@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GM Hummer EV: designing for the stop · Srivardini Reddy</title>
+<meta name="description" content="Case study: stationary UX for GM's Hummer EV. Oasis Mode for recovery while it charges, Guardian Mode for protection while it sits parked.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srivardini Reddy">
+<meta property="og:title" content="GM Hummer EV: designing for the stop · Srivardini Reddy">
+<meta property="og:description" content="Case study: stationary UX for GM's Hummer EV. Oasis Mode for recovery while it charges, Guardian Mode for protection while it sits parked.">
+<meta property="og:url" content="https://vardiinii.github.io/case-studies/cockpit.html">
+<meta property="og:image" content="https://vardiinii.github.io/images/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Srivardini Reddy, UX researcher and designer. Designing products with the user at the center.">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var p={};try{p=JSON.parse(localStorage.getItem("sv-prefs"))||{}}catch(e){}var m=function(q){return window.matchMedia&&window.matchMedia(q).matches};d.dataset.size=p.size||"m";d.dataset.contrast=p.contrast||(m("(prefers-contrast: more)")?"high":"std");d.dataset.spacing=p.spacing||"std";d.dataset.motion=p.motion||(m("(prefers-reduced-motion: reduce)")?"reduce":"std")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body data-theme="cockpit">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="band">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Srivardini <em>Reddy</em></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../work.html" aria-current="true">Work</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="cs-hero cs-hero-art">
+      <div style="display:grid;gap:1.25rem">
+        <p class="kicker">Case study 04 · Automotive UX · GM × UMSI</p>
+        <h1>Designing for the hours GM's Hummer EV stands still.</h1>
+        <p class="lede">Everyone designs for the drive. For The Future of Truck, a General Motors project with the University of Michigan School of Information, we designed for the stop. This is stationary UX: what an electric truck does for its driver while it charges, waits or sits parked.</p>
+      </div>
+      <img class="art" src="../images/cockpit/truck.png" alt="A GMC Hummer EV pickup in three-quarter view." width="720" height="482">
+    </div>
+    <div class="cs-hero" style="padding-top:0">
+      <dl class="cs-meta" style="margin-top:0">
+        <div><dt>My role</dt><dd>UX designer · team project</dd></div>
+        <div><dt>Scope</dt><dd>Driver cluster, center display and companion app · General Motors with UMSI</dd></div>
+        <div><dt>Tools</dt><dd>Figma, FigJam, Google Forms</dd></div>
+        <div><dt>Methods</dt><dd>Primary and secondary research, persona, scenarios, storyboards, prototyping</dd></div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<div class="chapters">
+  <div class="wrap">
+    <nav aria-label="Case study sections">
+      <ol>
+        <li><a href="#situation">Situation</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#outcome">Outcome</a></li>
+      </ol>
+    </nav>
+    <nav aria-label="Site shortcuts">
+      <ul class="chapters-site">
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../connect.html">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+  <!-- ========== 01 Situation ========== -->
+  <section id="situation" class="cs-section" aria-labelledby="h-situation">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">01 · Situation</p>
+        <h2 id="h-situation">GM's brief asked for the usual driving screens</h2>
+        <p>GM asked for an in-cabin and mobile experience for the Hummer EV. Most infotainment is built around navigation, drive modes and performance readouts. We looked at the hours the truck spends doing none of it.</p>
+      </div>
+
+      <div class="glance">
+        <div class="card"><h3>Brief 01</h3><p>A bold, optimistic mobile landing experience.</p></div>
+        <div class="card"><h3>Brief 02</h3><p>A driver cluster with a speedometer.</p></div>
+        <div class="card"><h3>Brief 03</h3><p>A center display with apps.</p></div>
+      </div>
+
+      <div class="sub text-then-media">
+        <div class="stack">
+          <p class="kicker">The focus · stationary UX</p>
+          <p class="pull">An electric truck's stationary time is <em>unclaimed design space.</em></p>
+          <p>Stationary UX is the experience of a vehicle while it isn't moving. For an EV those hours add up: charging stops, waiting in lots, pulling over to collect yourself. They repeat, the powertrain is off, and they are when drivers feel most tired and least safe. No one designs for them.</p>
+        </div>
+        <figure style="max-width:820px">
+          <a class="zoom" href="../images/cockpit/overview.jpg"><img class="shot" src="../images/cockpit/overview.jpg" alt="The Hummer EV cabin concept: the driver cluster above the center display, both in a dark interface with gold accents." width="1600" height="900" loading="lazy"></a>
+          <figcaption>The cabin we designed: driver cluster and center display.</figcaption>
+        </figure>
+      </div>
+
+      <div class="sub">
+        <h3>Three stationary moments in scope</h3>
+        <ul class="moments">
+          <li><h4>Charging, 20 to 40 minutes</h4><p>Dead time in a cold cabin, scrolling a phone while the battery fills.</p><span class="mode">Oasis Mode</span></li>
+          <li><h4>Pulled over after a near miss</h4><p>A deer, a skid, a close call. Hands still shaking, miles still to go.</p><span class="mode">Oasis Mode</span></li>
+          <li><h4>Parked alone at night</h4><p>The walk back to the truck through an empty, badly lit structure.</p><span class="mode">Guardian Mode</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 02 Problem ========== -->
+  <section id="problem" class="cs-section" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">02 · Problem</p>
+        <h2 id="h-problem">Charging time feels empty, and parked time feels unsafe</h2>
+        <p>Four findings from primary and secondary research.</p>
+      </div>
+      <ol class="fails">
+        <li><span class="f-n" aria-hidden="true">01</span><div><div class="f-top"><h4>Charging stops run 20 to 40 minutes with nothing to do</h4></div><p>The EV transition created a new pocket of idle time.</p></div></li>
+        <li><span class="f-n" aria-hidden="true">02</span><div><div class="f-top"><h4>Safety anxiety peaks when parked, not while driving</h4></div><p>The scary moment is the unlit parking structure at 10:45 PM.</p></div></li>
+        <li><span class="f-n" aria-hidden="true">03</span><div><div class="f-top"><h4>Women rank personal safety as their top unmet need</h4></div><p>A large priority, hiding in plain sight.</p></div></li>
+        <li><span class="f-n" aria-hidden="true">04</span><div><div class="f-top"><h4>Wellness is entering luxury cars, without biometrics</h4></div><p>Comfort features are static presets. None respond to how you feel.</p></div></li>
+      </ol>
+
+      <div class="sub card persona" style="max-width:52rem">
+        <p class="kicker">Primary user</p>
+        <p class="pull" style="margin-top:.5rem">"I just want the car to take care of me <em>for once.</em>"</p>
+        <p style="margin-top:1rem">Maya, 34. Capable and independent. She doesn't want hand-holding. She wants the truck to quietly have her back, so she stops being the only one watching out for herself.</p>
+        <ul class="tags" style="margin-top:1rem"><li class="tag">Solo driver</li><li class="tag">Frequent highway trips</li><li class="tag">Safety conscious</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 03 Process ========== -->
+  <section id="process" class="cs-section" aria-labelledby="h-process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">03 · Process</p>
+        <h2 id="h-process">Two modes for the stopped truck, across three surfaces</h2>
+        <p>We split stationary time into two needs: recovery and protection. Then we put each where it fits best. Recovery lives on the big display, where there is room to relax. Protection lives on the phone she carries.</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card"><p class="kicker">Mode 01 · Recovery</p><h3 style="margin-top:.4rem">Oasis Mode</h3><p style="margin-top:.4rem">Turns dead charging time and post-shock fatigue into recovery, guided by biometric feedback.</p></div>
+        <div class="card"><p class="kicker">Mode 02 · Protection</p><h3 style="margin-top:.4rem">Guardian Mode</h3><p style="margin-top:.4rem">Turns the parked truck into active protection for solo drivers: a perimeter to watch, deter and escalate.</p></div>
+      </div>
+
+      <div class="sub stepper" data-tabs>
+        <h3 style="margin-bottom:1rem">One experience, three surfaces</h3>
+        <div role="tablist" aria-label="Surfaces">
+          <button role="tab" id="t-s1" aria-controls="p-s1" aria-selected="true"><span class="step-n">1</span> Driver cluster</button>
+          <button role="tab" id="t-s2" aria-controls="p-s2" aria-selected="false"><span class="step-n">2</span> Center display</button>
+          <button role="tab" id="t-s3" aria-controls="p-s3" aria-selected="false"><span class="step-n">3</span> Companion app</button>
+        </div>
+        <div role="tabpanel" id="p-s1" aria-labelledby="t-s1" tabindex="0">
+          <div class="text-then-media">
+            <p>Speed, range, navigation and lane assist. Calm and glanceable. Shows Oasis status without stealing focus.</p>
+            <a class="zoom" style="max-width:820px" href="../images/cockpit/cluster.png"><img class="shot" src="../images/cockpit/cluster.png" alt="Driver cluster: speed in the center, with range, navigation and lane assist around it." width="1231" height="477" loading="lazy"></a>
+          </div>
+        </div>
+        <div role="tabpanel" id="p-s2" aria-labelledby="t-s2" tabindex="0" hidden>
+          <div class="text-then-media">
+            <p>Home for Oasis Mode, climate, media and vehicle controls. Where Maya picks and tunes a session.</p>
+            <a class="zoom" style="max-width:640px" href="../images/cockpit/center-display.jpg"><img class="shot" src="../images/cockpit/center-display.jpg" alt="Center display: the Oasis Mode screen titled Choose Your Experience." width="964" height="742" loading="lazy"></a>
+          </div>
+        </div>
+        <div role="tabpanel" id="p-s3" aria-labelledby="t-s3" tabindex="0" hidden>
+          <div class="text-then-media">
+            <p>Home for Guardian Mode and remote control: lock, remote start, battery, Walk Mode and threat response.</p>
+            <img class="shot--plain" src="../images/cockpit/app-home.png" alt="Guardian companion app home: truck status, quick actions for lock, remote start, battery and alerts, and Walk, Sentry and Occupied modes." width="500" height="990" loading="lazy" style="max-width:240px">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 04 Solution ========== -->
+  <section id="solution" class="cs-section" aria-labelledby="h-solution">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">04 · Solution</p>
+        <h2 id="h-solution">Oasis Mode turns a charging stop into recovery</h2>
+        <p>Oasis reads heart rate and a stress score, then runs seat, lighting, sound and massage as one guided session. Pick a preset.</p>
+      </div>
+
+      <div class="decision card" style="max-width:640px">
+          <div class="seg" data-toggle="oasis" data-target="#oasis, #oasis-pic" role="group" aria-label="Oasis preset">
+            <button type="button" data-value="nap" aria-pressed="true">Power Nap</button>
+            <button type="button" data-value="focus" aria-pressed="false">Refocus</button>
+            <button type="button" data-value="relax" aria-pressed="false">Deep Relax</button>
+          </div>
+          <div id="oasis">
+            <div data-show="oasis=nap"><p class="pull">15 min</p><p>A quick rest to recharge. Built for highway breaks and midday fatigue.</p></div>
+            <div data-show="oasis=focus" hidden><p class="pull">10 min</p><p>A mindful breathing session to sharpen focus before something important.</p></div>
+            <div data-show="oasis=relax" hidden><p class="pull">25 min</p><p>Full relaxation with massage and calming sound, for stress relief and a mental reset.</p></div>
+          </div>
+        <div id="oasis-pic" style="margin-top:1.25rem;max-width:560px">
+          <figure data-show="oasis=nap"><img class="shot" src="../images/cockpit/session-nap.jpg" alt="A Power Nap session running on the center display, with a timer and live biometrics." width="549" height="393" loading="lazy"><figcaption>Power Nap, in session.</figcaption></figure>
+          <figure data-show="oasis=focus" hidden><img class="shot" src="../images/cockpit/oasis-presets.png" alt="The three Oasis presets on the center display: Power Nap, Refocus and Deep Relax." width="602" height="718" loading="lazy" style="max-width:340px"><figcaption>The three presets, side by side.</figcaption></figure>
+          <figure data-show="oasis=relax" hidden><img class="shot" src="../images/cockpit/session-relax.jpg" alt="A Deep Relax session running on the center display, with live heart rate and stress score." width="549" height="384" loading="lazy"><figcaption>Deep Relax, in session.</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="sub decision">
+        <h3>Or build your own session</h3>
+        <div class="seg" data-toggle="custom" data-target="#custom" role="group" aria-label="Custom session setting">
+          <button type="button" data-value="amb" aria-pressed="true">Ambience</button>
+          <button type="button" data-value="comfort" aria-pressed="false">Comfort</button>
+          <button type="button" data-value="dur" aria-pressed="false">Duration</button>
+        </div>
+        <div id="custom" class="text-then-media">
+          <p data-show="custom=amb">Fireplace, Under the Sea, Woods, Romance or Candle Lights, with a soundscape of ocean waves, rainfall or forest.</p>
+          <figure data-show="custom=amb" style="max-width:520px"><img class="shot" src="../images/cockpit/custom-ambience.jpg" alt="Custom session screen, Ambience step: a grid of scenes to choose from." width="870" height="775" loading="lazy"></figure>
+          <p data-show="custom=comfort" hidden>Light brightness and colour, plus massage zones and intensity.</p>
+          <figure data-show="custom=comfort" hidden style="max-width:520px"><img class="shot" src="../images/cockpit/custom-comfort.jpg" alt="Custom session screen, Comfort step: a seat diagram with massage zones and intensity." width="867" height="775" loading="lazy"></figure>
+          <p data-show="custom=dur" hidden>A timer, so the session ends when she needs it to, not when the battery is full.</p>
+          <figure data-show="custom=dur" hidden style="max-width:520px"><img class="shot" src="../images/cockpit/custom-duration.jpg" alt="Custom session screen, Duration step: a session timer." width="868" height="775" loading="lazy"></figure>
+        </div>
+      </div>
+
+      <div class="sub grid grid-2" style="align-items:start">
+        <div class="stack">
+          <p class="kicker">Scenario · the charge stop · Chicago to Detroit</p>
+          <h3>Three hours in. 28 minutes to restore.</h3>
+          <p>28 minutes to 90% charge. Instead of scrolling in a cold cabin, Maya taps Deep Relax. The seat reclines, the light warms, a fireplace soundscape fills the cabin and the massage begins. She pulls out restored, not restless.</p>
+          <figure>
+            <a class="zoom" href="../images/cockpit/storyboard.jpg"><img class="shot" src="../images/cockpit/storyboard.jpg" alt="Four-panel storyboard: Maya charging at night, choosing a session on the display, relaxing as the cabin changes, and driving off rested." width="1200" height="954" loading="lazy"></a>
+            <figcaption>The charge stop, as a storyboard.</figcaption>
+          </figure>
+        </div>
+        <div class="stack">
+          <p class="kicker">Scenario · after a near miss</p>
+          <h3>Oasis is also a reset after a shock.</h3>
+          <p>A deer bolts across a wet highway, and the near miss leaves you shaking for miles. Alert systems create a moment of wakefulness, not recovery. Oasis gives her a few calm minutes before she drives on.</p>
+          <figure>
+            <img class="shot" src="../images/cockpit/near-miss.jpg" alt="Illustration: a driver gasps as a deer leaps across a dark, rainy road in her headlights." width="1000" height="771" loading="lazy">
+            <figcaption>The near miss, as an illustration.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h2 style="font-size:clamp(1.7rem,3.2vw,2.3rem)">Guardian Mode turns the parked truck into a perimeter</h2>
+        <ul class="moments" style="margin-top:1.25rem">
+          <li><h4>Walk Mode</h4><p>Live distance, live cameras, a lit path and a perimeter scan as she walks to the truck.</p></li>
+          <li><h4>Sentry Mode</h4><p>Continuous watch over the truck and its surroundings.</p></li>
+          <li><h4>Occupied Mode</h4><p>Protection while a pet or child waits inside.</p></li>
+          <li><h4>Threat response</h4><p>Camera feed, distance and one-tap actions, with a clear way to dismiss.</p></li>
+        </ul>
+
+        <div class="card" data-scenario data-reset-to="1" style="margin-top:2rem">
+          <p class="kicker">Run the scenario · 10:45 PM · parking structure</p>
+          <h3 style="margin-top:.4rem">Maya walks back to her truck alone. Follow what Guardian Mode does.</h3>
+          <p style="margin-top:.5rem;max-width:62ch">She has finished a late shift. Her truck is parked on an upper level of a dim parking structure. Press <strong>Next step</strong> to move through the night. When an alert appears, you choose: keep escalating, or dismiss it as a false alarm.</p>
+          <div class="scn">
+            <div>
+              <ol class="scn-steps" aria-label="Guardian Mode, step by step">
+                <li data-title="She starts Walk Mode" data-text="Before she sets off, Maya opens the app. The truck is 340 feet away. She taps Start Walk Mode, and the truck gets ready to pulse its lights, light her path and scan the perimeter." data-img="../images/cockpit/walk-setup.png" data-alt="Walk Mode setup screen in the companion app." data-cap="Walk Mode, before she sets off."><span class="k" aria-hidden="true">1</span><span>She starts Walk Mode</span></li>
+                <li data-title="The truck escorts her" data-text="The path lights up and the cameras scan. Her phone counts down the distance and shows the surroundings are clear." data-img="../images/cockpit/walk-active.png" data-alt="Walk Mode active: live distance to the truck and a camera view." data-cap="Walk Mode, active."><span class="k" aria-hidden="true">2</span><span>The truck escorts her</span></li>
+                <li data-alert="true" data-title="Alert: motion detected near the truck" data-text="The perimeter scan picks up movement near the front of the truck. Her phone shows the camera feed, the distance and four one-tap actions." data-img="../images/cockpit/threat.png" data-alt="Threat Detected screen with a camera feed and buttons for Call 911, Notify emergency contact, Trigger Horn Burst and Dismiss as False Alarm." data-cap="Threat response."><span class="k" aria-hidden="true">3</span><span>Motion detected</span></li>
+                <li data-alert="true" data-title="One tap: horn burst" data-text="The horn sounds for 3 seconds to deter whoever is near. One more tap cancels it." data-img="../images/cockpit/threat.png" data-alt="Threat Detected screen, Trigger Horn Burst." data-cap="Horn burst: 3 seconds, cancellable."><span class="k" aria-hidden="true">4</span><span>Horn burst</span></li>
+                <li data-alert="true" data-title="Her trusted contact is notified" data-text="If the threat stays, one more tap alerts her emergency contact." data-img="../images/cockpit/threat.png" data-alt="Threat Detected screen, Notify emergency contact." data-cap="Notify emergency contact."><span class="k" aria-hidden="true">5</span><span>Trusted contact notified</span></li>
+                <li data-alert="true" data-title="Call 911" data-text="The last step in the chain, on the same screen. Each step is one tap, and each one stays her call." data-img="../images/cockpit/threat.png" data-alt="Threat Detected screen, Call 911." data-cap="Call 911."><span class="k" aria-hidden="true">6</span><span>Call 911</span></li>
+              </ol>
+              <div class="scn-now" data-now aria-live="polite"></div>
+              <div class="scn-controls">
+                <button type="button" class="btn btn--ghost" data-back><span aria-hidden="true">←</span> Back</button>
+                <button type="button" class="btn" data-next>Next step <span aria-hidden="true">→</span></button>
+                <button type="button" class="btn btn--ghost" data-dismiss hidden>Dismiss as false alarm</button>
+                <button type="button" class="btn" data-restart hidden>Start over</button>
+              </div>
+            </div>
+            <figure class="scn-phone">
+              <img src="../images/cockpit/walk-setup.png" alt="Walk Mode setup screen in the companion app." width="500" height="988" loading="lazy">
+              <figcaption>Walk Mode, before she sets off.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 05 Outcome ========== -->
+  <section id="outcome" class="cs-section" aria-labelledby="h-outcome">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">05 · Outcome</p>
+        <h2 id="h-outcome">A truck looking after its driver while it stands still</h2>
+        <p>The concept answers Maya's wish directly: "I just want the car to take care of me for once."</p>
+      </div>
+      <h3 style="margin-bottom:1rem">Design decisions worth noting</h3>
+      <ol class="flow-list">
+        <li><div><h4>Designed for the pause, not only the drive</h4><p class="muted">Stationary time as design space separates this from an infotainment refresh.</p></div></li>
+        <li><div><h4>Biometric feedback closes the loop</h4><p class="muted">Stress and heart rate falling in real time make comfort responsive and measurable.</p></div></li>
+        <li><div><h4>Preset and custom, by design</h4><p class="muted">Presets for when Maya wants the cabin to decide. Customize for when she wants to.</p></div></li>
+        <li><div><h4>Safety defaults to the driver's judgment</h4><p class="muted">Guardian escalates step by step, and every alert offers a dismiss and a clear chain: horn, contact, 911.</p></div></li>
+        <li><div><h4>Right content, right surface</h4><p class="muted">Recovery on the display, protection on the phone.</p></div></li>
+      </ol>
+
+      <div class="sub">
+        <h3>What I'd validate next</h3>
+        <ul class="plain-list">
+          <li><strong>Which session does Maya reach for under stress?</strong> Usability-test the preset and custom split with tired drivers at a real charge stop.</li>
+          <li><strong>How many false alarms will a driver tolerate?</strong> Pressure-test Guardian Mode against alert fatigue before it ships.</li>
+          <li><strong>Who sees her heart rate?</strong> Define the privacy model for biometric data. Trust is the whole product.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap next-cs">
+  <a href="qr-menus.html"><span aria-hidden="true">←</span> Previous: QR Menus</a>
+  <a href="passiton.html">Next: PassItOn <span aria-hidden="true">→</span></a>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="signoff">Brought to you with curiosity and care <span class="sig">Srivardini Reddy</span></p>
+    <p class="muted a11y-hint">Change text size, contrast, spacing and motion from the round accessibility button, bottom right.</p>
+  </div>
+</footer>
+</body>
+</html>

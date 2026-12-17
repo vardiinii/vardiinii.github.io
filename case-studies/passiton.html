@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PassItOn: from the curb to the next student · Srivardini Reddy</title>
+<meta name="description" content="Case study: PassItOn, an independent concept for a verified University of Michigan marketplace to buy, sell, rent or give away what students leave behind.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srivardini Reddy">
+<meta property="og:title" content="PassItOn: from the curb to the next student · Srivardini Reddy">
+<meta property="og:description" content="Case study: PassItOn, an independent concept for a verified University of Michigan marketplace to buy, sell, rent or give away what students leave behind.">
+<meta property="og:url" content="https://vardiinii.github.io/case-studies/passiton.html">
+<meta property="og:image" content="https://vardiinii.github.io/images/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Srivardini Reddy, UX researcher and designer. Designing products with the user at the center.">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var p={};try{p=JSON.parse(localStorage.getItem("sv-prefs"))||{}}catch(e){}var m=function(q){return window.matchMedia&&window.matchMedia(q).matches};d.dataset.size=p.size||"m";d.dataset.contrast=p.contrast||(m("(prefers-contrast: more)")?"high":"std");d.dataset.spacing=p.spacing||"std";d.dataset.motion=p.motion||(m("(prefers-reduced-motion: reduce)")?"reduce":"std")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body data-theme="passiton">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="band">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Srivardini <em>Reddy</em></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../work.html" aria-current="true">Work</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="cs-hero">
+      <p class="kicker">Case study 05 · Independent concept · Campus of the Future</p>
+      <h1>A verified campus marketplace for the things students leave on the curb.</h1>
+      <p class="lede">Every May, usable furniture goes to the curb at the University of Michigan. Every August, someone goes looking for those exact things. PassItOn is a concept for a University of Michigan marketplace to buy, sell, rent or give away, built for the weeks when the gap is widest. I proposed it to U-M's Campus of the Future initiative in March 2026.</p>
+      <dl class="cs-meta">
+        <div><dt>My role</dt><dd>Concept, research and UI design · solo</dd></div>
+        <div><dt>Scope</dt><dd>Mobile marketplace concept · U-M Ann Arbor · three user groups</dd></div>
+        <div><dt>Tools</dt><dd>Figma, FigJam, Google Forms</dd></div>
+        <div><dt>Methods</dt><dd>Field documentation, student conversations, personas, concept design, UI design</dd></div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<div class="chapters">
+  <div class="wrap">
+    <nav aria-label="Case study sections">
+      <ol>
+        <li><a href="#situation">Situation</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#outcome">Outcome</a></li>
+      </ol>
+    </nav>
+    <nav aria-label="Site shortcuts">
+      <ul class="chapters-site">
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../connect.html">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+  <!-- ========== 01 Situation ========== -->
+  <section id="situation" class="cs-section" aria-labelledby="h-situation">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">01 · Situation</p>
+        <h2 id="h-situation">Move-out waste I watched pile up at the University of Michigan</h2>
+        <p>This isn't hypothetical. It happens every May and every August on campus, the same broken cycle each year.</p>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <figure>
+          <a class="zoom" href="../images/passiton/curb.jpg"><img class="shot" src="../images/passiton/curb.jpg" alt="Move-out at the University of Michigan: dumpsters and curbs piled with usable furniture, mattresses, shelves and boxes." width="695" height="444" loading="lazy"></a>
+          <figcaption>Move-out week at the University of Michigan.</figcaption>
+        </figure>
+        <figure class="quote">
+          <blockquote>"Every May I watched good furniture go to the curb, and every August someone was looking for exactly that thing."</blockquote>
+          <figcaption>U-M student · move-out interview</figcaption>
+        </figure>
+      </div>
+
+      <div class="sub">
+        <ul class="moments">
+          <li><h4>Good furniture in the trash</h4><p>Outgoing students dump usable items. There is no time to find a buyer before the move-out deadline.</p></li>
+          <li><h4>Incoming students scrambling</h4><p>No car, no network, no idea which group chat has the couch they need.</p></li>
+          <li><h4>Broken workarounds</h4><p>Facebook groups, GroupMes, spreadsheets. Chaotic, unverified and always a little too late.</p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 02 Problem ========== -->
+  <section id="problem" class="cs-section" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">02 · Problem</p>
+        <h2 id="h-problem">Campus reuse isn't a resource problem. It's a coordination problem.</h2>
+        <p>The items exist. The people who need them exist. Three kinds of student, one broken system.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card persona">
+          <h3>The incoming student</h3><p class="who">18 to 22 · first apartment</p>
+          <p>Tight budget, new city, no car to haul furniture. Doesn't know which group chat is current. Needs a couch and somewhere to start.</p>
+          <p class="pull" style="font-size:1.25rem;margin-top:1rem"><em>"Wait, which group chat is 'UofM Class of '28' again?"</em></p>
+        </div>
+        <div class="card persona">
+          <h3>The outgoing student</h3><p class="who">Move-out deadline</p>
+          <p>Has a bed frame with no place in the next apartment. Craigslist feels sketchy. The Facebook post got buried. They leave it by the trash, against their wishes.</p>
+          <p class="pull" style="font-size:1.25rem;margin-top:1rem"><em>"I posted, but it's buried under 20 other bed frames. Sorry, Earth."</em></p>
+        </div>
+        <div class="card persona">
+          <h3>The long-term resident</h3><p class="who">Occasional need</p>
+          <p>Needs a drill for one IKEA job. Doesn't want to buy one, doesn't know who to borrow from. Buys it, then throws it away at the next move.</p>
+          <p class="pull" style="font-size:1.25rem;margin-top:1rem"><em>"I need a drill for one piece of furniture. I can't justify buying one for this."</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 03 Process ========== -->
+  <section id="process" class="cs-section" aria-labelledby="h-process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">03 · Process</p>
+        <h2 id="h-process">How the PassItOn concept came together</h2>
+        <p>PassItOn began as a Campus of the Future proposal. I documented the problem at move-out, talked with students in all three groups, studied the workarounds they used and why they failed, then sketched the app around what I heard.</p>
+      </div>
+
+      <ol class="flow-list">
+        <li><div><h4>Documented the problem first-hand</h4><p class="muted">Move-out waste across campus, photographed during move-out week.</p></div></li>
+        <li><div><h4>Talked with incoming, outgoing and long-term students</h4><p class="muted">What they needed, where they looked and why the group chats let them down.</p></div></li>
+        <li><div><h4>Mapped the workarounds</h4><p class="muted">Facebook groups, GroupMes and spreadsheets: unverified, unsearchable and out of step with the calendar.</p></div></li>
+        <li><div><h4>Tested the idea against the university's priorities</h4><p class="muted">Then designed the core screens.</p></div></li>
+      </ol>
+
+      <div class="sub">
+        <h3>How it fits the University of Michigan's priorities</h3>
+        <p style="max-width:62ch">PassItOn aligns with all five of the University of Michigan's Impact Areas and with three of the seven Campus of the Future dimensions. The other four are not a natural fit, and I would rather say so than stretch.</p>
+        <ul class="impact">
+          <li><strong>Climate Action</strong><span>The furniture filling dumpsters every May is predictable waste, and preventable.</span></li>
+          <li><strong>Human Well-being</strong><span>Affordable local sourcing eases the financial and social stress of move-in.</span></li>
+          <li><strong>Life-Changing Education</strong><span>It removes material barriers, and makes reuse something students live, not only learn about.</span></li>
+          <li><strong>Democracy and Civic Engagement</strong><span>Peer-to-peer exchange between verified students builds trust and accountability.</span></li>
+          <li><strong>Advanced Technology</strong><span>A university-verified platform, built on Weblogin and the M-Card.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 04 Solution ========== -->
+  <section id="solution" class="cs-section" aria-labelledby="h-solution">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">04 · Solution</p>
+        <h2 id="h-solution">A marketplace built for campus life, not the open internet</h2>
+        <p>Not new technology. A better use of existing tools, in a trusted campus context.</p>
+      </div>
+      <div class="glance">
+        <div class="card"><h3>01 · Buy and sell</h3><p>List and find items within campus, timed around move-in and move-out.</p></div>
+        <div class="card"><h3>02 · Rent</h3><p>Short-term access to things you need once: drills, vacuums, ladders. Low cost, no ownership.</p></div>
+        <div class="card"><h3>03 · Verified community</h3><p>Access limited to U-M members through Weblogin or M-Card. Trust Craigslist and Facebook don't offer.</p></div>
+      </div>
+
+      <div class="sub year" data-tabs>
+        <h3>Walk through a year on campus</h3>
+        <p class="muted" style="max-width:62ch">Pick a point in the year, or press Next. Each stop shows what students live with today, and what PassItOn changes.</p>
+        <div class="year-track" role="tablist" aria-label="Points in the academic year">
+          <button role="tab" id="yt-1" aria-controls="yp-1" aria-selected="true" data-short="May"><span class="y-m">May</span><span class="y-t">Move-out</span></button>
+          <button role="tab" id="yt-2" aria-controls="yp-2" aria-selected="false" data-short="Summer"><span class="y-m">Summer</span><span class="y-t">Campus empties</span></button>
+          <button role="tab" id="yt-3" aria-controls="yp-3" aria-selected="false" data-short="August"><span class="y-m">August</span><span class="y-t">Move-in</span></button>
+          <button role="tab" id="yt-4" aria-controls="yp-4" aria-selected="false" data-short="September"><span class="y-m">September</span><span class="y-t">The semester</span></button>
+        </div>
+
+        <div role="tabpanel" id="yp-1" aria-labelledby="yt-1" tabindex="0">
+          <p class="y-context">Finals end and leases run out within days of each other. Everyone packs at once, and whatever doesn't fit in the car has to go.</p>
+          <div class="y-compare">
+            <div class="y-today"><p class="kicker">Today</p><h4>The curb fills</h4><p>Outgoing students drag good furniture to the trash. There is no time to find a buyer before the deadline.</p></div>
+            <div class="y-pio"><p class="kicker">With PassItOn</p><h4>Ten minutes to list it</h4><p>Instead of dragging a bookshelf to the curb, a student lists it in ten minutes. If the money doesn't matter, Free is one tap.</p></div>
+          </div>
+        </div>
+        <div role="tabpanel" id="yp-2" aria-labelledby="yt-2" tabindex="0" hidden>
+          <p class="y-context">Campus empties. The people who left things behind and the people who will need them are in different cities, on different group chats.</p>
+          <div class="y-compare">
+            <div class="y-today"><p class="kicker">Today</p><h4>The post gets buried</h4><p>Listings scatter across Facebook groups, GroupMes and spreadsheets. Unverified, and buried within hours.</p></div>
+            <div class="y-pio"><p class="kicker">With PassItOn</p><h4>Listings wait where students look</h4><p>Items stay searchable by dorm and neighbourhood, and the app counts down to move-in so nobody forgets.</p></div>
+          </div>
+        </div>
+        <div role="tabpanel" id="yp-3" aria-labelledby="yt-3" tabindex="0" hidden>
+          <p class="y-context">Thousands of new students arrive in the same week, most without a car, a local network or any idea where to start.</p>
+          <div class="y-compare">
+            <div class="y-today"><p class="kicker">Today</p><h4>New students scramble</h4><p>No car, no network, no idea which group chat has the couch they need.</p></div>
+            <div class="y-pio"><p class="kicker">With PassItOn</p><h4>A bed two blocks away</h4><p>A new student finds a bed from someone who graduated last spring, pays $30, and feels for the first time like they belong.</p></div>
+          </div>
+        </div>
+        <div role="tabpanel" id="yp-4" aria-labelledby="yt-4" tabindex="0" hidden>
+          <p class="y-context">Classes start and the small needs show up: one shelf to hang, one desk to build, one drill for an afternoon.</p>
+          <div class="y-compare">
+            <div class="y-today"><p class="kicker">Today</p><h4>Buy it, use it once, toss it</h4><p>A student buys a drill for one piece of furniture, then throws it out at the next move. The cycle resets.</p></div>
+            <div class="y-pio"><p class="kicker">With PassItOn</p><h4>Rent it for a day</h4><p>They rent a drill for $6 a day from a verified student nearby. Items stay in circulation, and reuse becomes the easy choice.</p></div>
+          </div>
+        </div>
+
+        <div class="y-nav">
+          <button type="button" class="btn btn--ghost" data-step="prev"><span aria-hidden="true">←</span> Previous</button>
+          <button type="button" class="btn" data-step="next">Next: <span data-next-label>Summer</span> <span aria-hidden="true">→</span></button>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>The app, and the decisions inside it</h3>
+        <div class="phones" style="margin-top:1rem;justify-content:center">
+          <figure><img class="shot--plain" src="../images/passiton/app-home.png" alt="PassItOn home screen: a search bar, a card about items passed on this semester, a note saying a residence hall exchanged 124 items this May, and newly listed items including a free desk lamp. Bottom tabs: Home, Rent, Sell, ISO, Profile." width="370" height="774" loading="lazy"><figcaption>Home. ISO, In Search Of, gets its own tab.</figcaption></figure>
+          <figure><img class="shot--plain" src="../images/passiton/app-rent.png" alt="Rent screen: category chips for tools, cleaning and kitchen, a banner saying move-in season is 11 weeks away, and rentals such as a power drill set at $6 a day on Central Campus." width="400" height="815" loading="lazy"><figcaption>Rent. Priced by the day, located by campus area.</figcaption></figure>
+          <figure><img class="shot--plain" src="../images/passiton/app-list.png" alt="List an Item screen: add up to 6 photos, title, description, and a listing type control with For Sale, For Rent and Free." width="361" height="773" loading="lazy"><figcaption>List an item. For Sale, For Rent or Free.</figcaption></figure>
+        </div>
+        <p class="muted" style="margin-top:.5rem;font-size:.9rem">Concept mockups. Numbers on the screens are placeholder data.</p>
+
+        <ol class="fails" style="margin-top:1.5rem">
+          <li><span class="f-n" aria-hidden="true">01</span><div><div class="f-top"><h4>Browse by dorm and campus area, not by miles</h4></div><p>Students think in "Northwood" and "two blocks from me". The filter matches the mental model of the group chats it replaces.</p></div></li>
+          <li><span class="f-n" aria-hidden="true">02</span><div><div class="f-top"><h4>An ISO tab in the main navigation</h4></div><p>In Search Of is the vocabulary campus swap groups already use. Giving demand its own space means the student with no couch doesn't wait for someone to list one.</p></div></li>
+          <li><span class="f-n" aria-hidden="true">03</span><div><div class="f-top"><h4>Free is a listing type, not a price of zero</h4></div><p>At the deadline, the outgoing student wants the thing gone. Free beside For Sale and For Rent removes friction at the moment items get abandoned, and keeps the platform open to students with no money to spend.</p></div></li>
+          <li><span class="f-n" aria-hidden="true">04</span><div><div class="f-top"><h4>The interface knows what week it is</h4></div><p>The whole problem is a timing mismatch, so the app treats time as a signal. "Move-in season is 11 weeks away" isn't decoration.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 05 Outcome ========== -->
+  <section id="outcome" class="cs-section" aria-labelledby="h-outcome">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">05 · Outcome</p>
+        <h2 id="h-outcome">Where the PassItOn concept landed</h2>
+        <p>I proposed PassItOn to U-M's Campus of the Future initiative in March 2026 and presented it at the UMSI Exposition. It was an independent project, and I am no longer developing it.</p>
+      </div>
+
+      <div class="two-col">
+        <div>
+          <h3>What a pilot would have needed</h3>
+          <ul class="plain-list">
+            <li><strong>Verification access.</strong> Weblogin or M-Card verification open to a student-built platform.</li>
+            <li><strong>One move window, one building first.</strong> The model depends on seasonal density. A marketplace with ten listings is worse than a group chat.</li>
+            <li><strong>Trust beyond verification.</strong> Weblogin proves someone belongs to U-M. It doesn't settle payment, item condition, no-shows or meeting a stranger to hand over a couch.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>What I learned</h3>
+          <ul class="plain-list">
+            <li><strong>A pitch and a case study answer different questions.</strong> A pitch asks "will you back this?" A case study asks "how do you think?"</li>
+            <li><strong>Honest scope is a strength.</strong> Saying three of seven dimensions fit, not seven, made the rest more believable.</li>
+            <li><strong>Timing is a design material.</strong> The problem lived in the calendar, so the product had to as well.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="sub">
+        <p class="pull">PassItOn. <em>Because someone else needs it next.</em></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap next-cs">
+  <a href="cockpit.html"><span aria-hidden="true">←</span> Previous: GM Hummer EV</a>
+  <a href="sacred-spectacle.html">Next: When the Sacred Becomes Spectacle <span aria-hidden="true">→</span></a>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="signoff">Brought to you with curiosity and care <span class="sig">Srivardini Reddy</span></p>
+    <p class="muted a11y-hint">Change text size, contrast, spacing and motion from the round accessibility button, bottom right.</p>
+  </div>
+</footer>
+</body>
+</html>

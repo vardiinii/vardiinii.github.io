@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maker Works: in-depth website UX research · Srivardini Reddy</title>
+<meta name="description" content="Case study: in-depth UX research on a small Ann Arbor makerspace's website, from heuristic evaluation and competitive analysis to usability testing and four evidence-based fixes.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srivardini Reddy">
+<meta property="og:title" content="Maker Works: in-depth website UX research · Srivardini Reddy">
+<meta property="og:description" content="Case study: in-depth UX research on a small Ann Arbor makerspace's website, from heuristic evaluation and competitive analysis to usability testing and four evidence-based fixes.">
+<meta property="og:url" content="https://vardiinii.github.io/case-studies/maker-works.html">
+<meta property="og:image" content="https://vardiinii.github.io/images/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Srivardini Reddy, UX researcher and designer. Designing products with the user at the center.">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var p={};try{p=JSON.parse(localStorage.getItem("sv-prefs"))||{}}catch(e){}var m=function(q){return window.matchMedia&&window.matchMedia(q).matches};d.dataset.size=p.size||"m";d.dataset.contrast=p.contrast||(m("(prefers-contrast: more)")?"high":"std");d.dataset.spacing=p.spacing||"std";d.dataset.motion=p.motion||(m("(prefers-reduced-motion: reduce)")?"reduce":"std")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body data-theme="maker">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="band">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Srivardini <em>Reddy</em></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../work.html" aria-current="true">Work</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="cs-hero">
+      <p class="kicker">Case study 02 · Website UX research</p>
+      <h1>In-depth UX research on Maker Works' website, from first visit to membership.</h1>
+      <p class="lede">Maker Works is a small makerspace business in Ann Arbor. It sells classes, tool time and memberships, and its website is where most people meet it first. We researched the website in depth, through a heuristic evaluation, a competitive analysis and moderated usability tests with five first-time visitors, and mapped every point where curiosity stalled before membership.</p>
+      <dl class="cs-meta">
+        <div><dt>My role</dt><dd>UX researcher · heuristic evaluation and synthesis lead</dd></div>
+        <div><dt>Scope</dt><dd>Desktop website · 5 participants · 7 tasks</dd></div>
+        <div><dt>Tools</dt><dd>Zoom, Miro, Google Sheets, Google Forms</dd></div>
+        <div><dt>Methods</dt><dd>Heuristic evaluation, competitive analysis, moderated usability testing, affinity mapping</dd></div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<div class="chapters">
+  <div class="wrap">
+    <nav aria-label="Case study sections">
+      <ol>
+        <li><a href="#situation">Situation</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#findings">Findings</a></li>
+        <li><a href="#outcome">Outcome</a></li>
+      </ol>
+    </nav>
+    <nav aria-label="Site shortcuts">
+      <ul class="chapters-site">
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../connect.html">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+  <!-- ========== 01 Situation ========== -->
+  <section id="situation" class="cs-section" aria-labelledby="h-situation">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">01 · Situation</p>
+        <h2 id="h-situation">A loved makerspace with a website failing to convert visitors</h2>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <div class="stack">
+          <p>In person, Maker Works has a strong reputation: classes, tool access, memberships and community events under one roof. Online, the story was different.</p>
+          <p>For anyone thinking about joining, the website is the first touchpoint. Maker Works wanted it to turn curious visitors into people who walk through the door. In April 2025 it was struggling at the job, and our team of five set out to find exactly where, and why.</p>
+        </div>
+        <figure>
+          <a class="zoom" href="../images/maker-works/homepage-2025.jpg"><img class="shot" src="../images/maker-works/homepage-2025.jpg" alt="The Maker Works homepage in April 2025: a row of class photos under the heading Maker Works Community Workshops, with 11 items in the main navigation." width="837" height="397" loading="lazy"></a>
+          <figcaption>The homepage we tested, April 2025. Count the menu: 11 items.</figcaption>
+        </figure>
+      </div>
+
+      <div class="sub">
+        <h3>My part in a five-person study</h3>
+        <div class="own-legend" aria-hidden="true"><span class="led"><i></i>I led</span><span class="shared"><i></i>Shared</span><span><i></i>Whole team</span></div>
+        <ol class="own" aria-label="Study phases and who led each one">
+          <li data-own="led"><span class="dot" aria-hidden="true"></span><h4>Heuristic evaluation</h4><span class="who">I led</span><p>Audited the site against Nielsen's 10 heuristics. The severity matrix set what we tested.</p></li>
+          <li data-own="led"><span class="dot" aria-hidden="true"></span><h4>Competitive analysis</h4><span class="who">I led</span><p>Benchmarked makerspaces on sign-up, booking and class discovery.</p></li>
+          <li data-own="shared"><span class="dot" aria-hidden="true"></span><h4>Task design</h4><span class="who">Shared</span><p>Wrote Tasks 3 to 5, the conversion tasks, plus the screener and debrief.</p></li>
+          <li data-own="team"><span class="dot" aria-hidden="true"></span><h4>Moderated testing</h4><span class="who">Team</span><p>Five remote think-aloud sessions on Zoom.</p></li>
+          <li data-own="led"><span class="dot" aria-hidden="true"></span><h4>Synthesis</h4><span class="who">I led</span><p>Clustered every observation into four failure themes.</p></li>
+          <li data-own="led"><span class="dot" aria-hidden="true"></span><h4>Findings and fixes</h4><span class="who">I led</span><p>Tied each failure to a design move, including Gifts to Packages.</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 02 Problem ========== -->
+  <section id="problem" class="cs-section" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">02 · Problem</p>
+        <h2 id="h-problem">New visitors couldn't find the way in</h2>
+        <p>Becoming a member is a journey from curious to committed, and every step of it runs through the website. New visitors kept getting stuck. They couldn't work out how to become members, couldn't find classes filed under a label they'd never predict, couldn't reserve tools and couldn't find the consulting page at all.</p>
+      </div>
+
+      <ol class="journey" aria-label="The path from curious visitor to member">
+        <li data-state="ok"><h4>Discover</h4><p>Lands on the homepage and likes what it sees.</p><span class="flag">Held up</span></li>
+        <li data-state="warn"><h4>Explore</h4><p>Looks for classes, tools and what membership involves.</p><span class="flag">Wobbled</span></li>
+        <li data-state="bad"><h4>Commit</h4><p>Reserves a tool, buys a class bundle, books consulting.</p><span class="flag">Broke down</span></li>
+        <li data-state="warn"><h4>Join</h4><p>Signs the membership form, then learns sign-up happens in person.</p><span class="flag">Surprised people</span></li>
+      </ol>
+
+      <div class="task" data-task style="margin-top:2rem">
+        <script type="application/json">{
+          "answer": "GIFTS",
+          "start": {"head": "Where would you click first?", "body": "Pick the menu item where you expect to find the bundle."},
+          "giveup": {"head": "Four tries, still not found. Most participants stalled here too.", "body": "The bundle lived under GIFTS, highlighted above. 60% of participants failed this task."},
+          "found": {"head": "Found it. The bundle lived under GIFTS.", "body": "60% of participants failed this task. Most never looked there."},
+          "special": {"CLASSES": {"head": "Not here. Classes lists single classes.", "body": "Every participant who failed this task started at Classes too."}},
+          "hint": "Hint: think about where a shop puts things you buy for someone else."
+        }</script>
+        <div class="task-top">
+          <div>
+            <p class="kicker">Feel it yourself · Task 4 of 7</p>
+            <h3 style="margin-top:.4rem">Add the Metal Welding class bundle to your cart. Where do you start?</h3>
+            <p class="task-goal">This is the menu participants saw. Your goal: find the page selling a bundle of welding classes. Each wrong pick says so, and after four wrong picks the answer appears, along with what participants said.</p>
+          </div>
+          <p class="task-count">Clicks: <strong data-count>0</strong></p>
+        </div>
+        <div class="task-nav" role="group" aria-label="Maker Works main navigation">
+          <button type="button" data-label="HOME">HOME</button>
+          <button type="button" data-label="FAQ">FAQ</button>
+          <button type="button" data-label="CLASSES">CLASSES</button>
+          <button type="button" data-label="MEMBERSHIP">MEMBERSHIP</button>
+          <button type="button" data-label="TOOLS">TOOLS</button>
+          <button type="button" data-label="TOURS">TOURS</button>
+          <button type="button" data-label="MEET THE MAKERS">MEET THE MAKERS</button>
+          <button type="button" data-label="GIFTS">GIFTS</button>
+          <button type="button" data-label="EVENTS">EVENTS</button>
+          <button type="button" data-label="THE BLOG">THE BLOG</button>
+          <button type="button" data-label="DONATE!">DONATE!</button>
+        </div>
+        <div class="task-msg" aria-live="polite">
+          <p class="h" data-head></p>
+          <p data-body></p>
+        </div>
+        <div class="task-reveal" data-reveal hidden>
+          <blockquote>"I would not associate a class with gifts. I would not have looked under the gifts page."</blockquote>
+          <p class="kicker">User test 3 · Task 4</p>
+          <p>Our fix: rename Gifts to Packages and nest it under Classes.</p>
+          <div class="task-fix" aria-label="Recommended structure"><span>CLASSES ▾</span><span class="new">PACKAGES</span></div>
+        </div>
+        <button type="button" class="btn btn--ghost" data-retry>Start over</button>
+      </div>
+
+      <div class="sub">
+        <p class="hmw"><span class="kicker">The brief</span>How might we help online visitors feel confident, informed and motivated to visit in person, and how do we measure whether we succeeded?</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 03 Process ========== -->
+  <section id="process" class="cs-section" aria-labelledby="h-process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">03 · Process</p>
+        <h2 id="h-process">Heuristics first, so the test hits the weak spots</h2>
+        <p>I ran the heuristic evaluation before we wrote the test. The worst-rated screens became Tasks 3 to 5, which is why those tasks told us the most.</p>
+      </div>
+
+      <div class="stepper" data-tabs>
+        <div role="tablist" aria-label="Research steps">
+          <button role="tab" id="t-heur" aria-controls="p-heur" aria-selected="true"><span class="step-n">1</span> Heuristic evaluation</button>
+          <button role="tab" id="t-comp" aria-controls="p-comp" aria-selected="false"><span class="step-n">2</span> Competitive analysis</button>
+          <button role="tab" id="t-test" aria-controls="p-test" aria-selected="false"><span class="step-n">3</span> Moderated testing</button>
+          <button role="tab" id="t-syn" aria-controls="p-syn" aria-selected="false"><span class="step-n">4</span> Synthesis</button>
+        </div>
+
+        <div role="tabpanel" id="p-heur" aria-labelledby="t-heur" tabindex="0">
+          <p><span class="step-badge">My lead</span></p>
+          <p style="margin-top:.75rem">An independent audit against Nielsen's 10 heuristics. Ten problems, each rated on Nielsen's 0 to 4 severity scale.</p>
+          <div class="sev-bar" role="img" aria-label="Severity split: 6 critical, 3 high, 1 low"><span class="c" style="--n:6"></span><span class="h" style="--n:3"></span><span class="l" style="--n:1"></span></div>
+          <div class="sev-legend"><span class="sev sev--critical">Critical · 4</span> 6 issues <span class="sev sev--high">High · 3</span> 3 issues <span class="sev sev--medium">Medium · 2</span> none <span class="sev sev--low">Low · 1</span> 1 issue</div>
+          <div class="table-wrap">
+            <table>
+              <caption class="sr-only">Heuristic evaluation findings, ordered as logged</caption>
+              <thead><tr><th scope="col">Screen</th><th scope="col">Problem</th><th scope="col">Heuristic</th><th scope="col">Severity</th></tr></thead>
+              <tbody>
+                <tr class="row--critical"><td>Sitewide</td><td>Three link styles: "click here", blue underlined and blue without an underline.</td><td>Consistency and standards</td><td><span class="sev sev--critical">Critical</span></td></tr>
+                <tr class="row--critical"><td>Sitewide</td><td>Unclear text hierarchy makes scanning hard.</td><td>Recognition rather than recall</td><td><span class="sev sev--critical">Critical</span></td></tr>
+                <tr class="row--critical"><td>Metal tools</td><td>Tool checkout accepts phone numbers and emails without checking them.</td><td>Error prevention</td><td><span class="sev sev--critical">Critical</span></td></tr>
+                <tr class="row--high"><td>Home</td><td>No character limit shown for names in the newsletter sign-up.</td><td>Error prevention</td><td><span class="sev sev--high">High</span></td></tr>
+                <tr class="row--high"><td>Metal tools</td><td>Key information hidden in nested dropdown menus.</td><td>Flexibility and efficiency of use</td><td><span class="sev sev--high">High</span></td></tr>
+                <tr class="row--low"><td>Home</td><td>Several competing images, no single clear message.</td><td>Aesthetic and minimalist design</td><td><span class="sev sev--low">Low</span></td></tr>
+                <tr class="row--high"><td>Sitewide</td><td>The fixed navigation bar never shows where you are.</td><td>Visibility of system status</td><td><span class="sev sev--high">High</span></td></tr>
+                <tr class="row--critical"><td>Metal tools</td><td>No tool availability indicator.</td><td>Visibility of system status</td><td><span class="sev sev--critical">Critical</span></td></tr>
+                <tr class="row--critical"><td>Metal tools</td><td>Rentable or members-only? You only find out after clicking a tool.</td><td>Visibility of system status</td><td><span class="sev sev--critical">Critical</span></td></tr>
+                <tr class="row--critical"><td>Metal tools</td><td>No way to filter tools by need. People click in and out again and again.</td><td>Recognition rather than recall</td><td><span class="sev sev--critical">Critical</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="p-comp" aria-labelledby="t-comp" tabindex="0" hidden>
+          <p><span class="step-badge">My lead</span></p>
+          <p style="margin:.75rem 0 1.25rem;max-width:62ch">I benchmarked comparable makerspaces on sign-up, tool booking and class discovery, to learn the structure visitors expect before they arrive. Almost every competitor put membership options and pricing on one clear page.</p>
+          <div class="grid grid-2" style="align-items:start">
+            <figure>
+              <a class="zoom" href="../images/maker-works/competitive-matrix.jpg"><img class="shot" src="../images/maker-works/competitive-matrix.jpg" alt="Feature comparison of Maker Works against All Hands Active, Next Fab, The Hawk, Nova Labs, U of M maker spaces and Joann, across physical space, tools, online membership sign-up, membership information, class booking, public access, location and online purchases." loading="lazy"></a>
+              <figcaption>Maker Works against six competitors: direct, indirect, partial and analogous.</figcaption>
+            </figure>
+            <figure>
+              <a class="zoom" href="../images/maker-works/competitive-membership.jpg"><img class="shot" src="../images/maker-works/competitive-membership.jpg" alt="Membership pages from comparable makerspaces, collected side by side, most with tiers and prices on one page." loading="lazy"></a>
+              <figcaption>How other makerspaces present membership.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="p-test" aria-labelledby="t-test" tabindex="0" hidden>
+          <p><span class="step-badge">Team · I wrote Tasks 3 to 5</span></p>
+          <div class="stats" style="margin-top:1rem">
+            <div class="stat"><p class="num">5</p><p class="lbl">participants, 1 pilot and 4 main</p></div>
+            <div class="stat"><p class="num">7</p><p class="lbl">scenario tasks, rising in stakes</p></div>
+            <div class="stat"><p class="num">25</p><p class="lbl">minutes per remote session</p></div>
+            <div class="stat"><p class="num">~85%</p><p class="lbl">of usability problems five users typically find</p><p class="src">Nielsen and Landauer's estimate, not a measure from this study</p></div>
+          </div>
+          <div class="grid grid-2" style="margin-top:1.5rem;align-items:start">
+            <dl class="stack">
+              <div><dt class="kicker">Participants</dt><dd style="margin:.2rem 0 0">No prior Maker Works experience. Interests across 3D printing, woodworking, Arduino, pottery and textiles.</dd></div>
+              <div><dt class="kicker">Format</dt><dd style="margin:.2rem 0 0">Moderated on Zoom, desktop only, think-aloud, one standard script.</dd></div>
+              <div><dt class="kicker">Measures</dt><dd style="margin:.2rem 0 0">Task success, time and errors, plus coded moments of confusion, frustration and abandonment.</dd></div>
+            </dl>
+            <figure>
+              <a class="zoom" href="../images/maker-works/session-notes.jpg"><img class="shot" src="../images/maker-works/session-notes.jpg" alt="A session log with timestamps, behaviour codes and observer comments, such as the participant going to the metal shop track and missing the Gifts page." loading="lazy"></a>
+              <figcaption>One session, logged minute by minute and coded.</figcaption>
+            </figure>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="p-syn" aria-labelledby="t-syn" tabindex="0" hidden>
+          <p><span class="step-badge">My lead</span></p>
+          <p style="margin:.75rem 0 1rem;max-width:62ch">I clustered observations and quotes from every session in three passes, then ranked the themes by the damage each one did at the moment of commitment.</p>
+          <div class="collage" role="group" aria-label="Affinity mapping, three passes">
+            <figure class="c1"><img src="../images/maker-works/affinity-1.jpg" alt="Pass 1: sticky notes grouped by participant." width="630" height="389" loading="lazy"></figure>
+            <figure class="c2"><img src="../images/maker-works/affinity-2.jpg" alt="Pass 2: three clusters of sticky notes for visiting and conversion, website navigation, and trust and retention." width="1400" height="340" loading="lazy"></figure>
+            <figure class="c3"><img src="../images/maker-works/affinity-3.jpg" alt="Pass 3: notes regrouped under background, small businesses and conversion rate, and websites and digital spaces, with key takeaways listed." width="941" height="526" loading="lazy"></figure>
+          </div>
+          <ol class="flow-list" style="margin-top:1.25rem">
+            <li><div><h4>Pass 1 · by participant</h4><p class="muted">Every observation and quote from each session, kept together.</p></div></li>
+            <li><div><h4>Pass 2 · three clusters</h4><p class="muted">Visiting and conversion, website navigation, trust and retention.</p></div></li>
+            <li><div><h4>Pass 3 · regrouped</h4><p class="muted">Around small-business conversion and digital spaces, which sharpened into four structural failures.</p></div></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 04 Findings ========== -->
+  <section id="findings" class="cs-section" aria-labelledby="h-findings">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">04 · Findings</p>
+        <h2 id="h-findings">Success collapsed where it mattered most</h2>
+        <p>The warm-up tasks went fine. The three tasks tied to becoming a customer are where people failed.</p>
+      </div>
+
+      <div class="results-key" aria-hidden="true"><span class="f"><i></i>Failed</span><span class="s"><i></i>Succeeded</span></div>
+      <div class="results-group">
+        <h3>Warm-up tasks · low stakes</h3>
+        <ol class="results">
+          <li><span class="r-task">T1 · Book a free tour</span><span class="r-bar" aria-hidden="true"><span style="--v:0%"></span></span><span class="r-val"><strong>0%</strong> failed</span></li>
+          <li><span class="r-task">T2 · Find the membership form</span><span class="r-bar" aria-hidden="true"><span style="--v:20%"></span></span><span class="r-val"><strong>20%</strong> failed</span></li>
+        </ol>
+      </div>
+      <div class="results-group is-conversion">
+        <h3>Conversion tasks · the moment a visitor commits</h3>
+        <ol class="results" start="3">
+          <li><span class="r-task">T3 · Reserve the CNC plasma cutter</span><span class="r-bar" aria-hidden="true"><span style="--v:50%"></span></span><span class="r-val"><strong>50%</strong> failed</span></li>
+          <li><span class="r-task">T4 · Add a class bundle to the cart<small>Filed under "Gifts"</small></span><span class="r-bar" aria-hidden="true"><span style="--v:60%"></span></span><span class="r-val"><strong>60%</strong> failed</span></li>
+          <li><span class="r-task">T5 · Find private consulting</span><span class="r-bar" aria-hidden="true"><span style="--v:60%"></span></span><span class="r-val"><strong>60%</strong> failed</span></li>
+        </ol>
+      </div>
+      <p class="muted" style="margin-top:.75rem;font-size:.9rem">n = 5. Not every participant reached every task, so some rates use a smaller base. Backup task T6, the children's policy via the FAQ, failed for 66%.</p>
+
+      <div class="sub stack">
+        <p class="pull" style="max-width:34ch">The site builds confidence in the first two minutes, then <em>breaks it exactly when commitment matters most.</em></p>
+        <div class="quotes-slim" style="max-width:40rem;margin-top:.75rem"><figure><blockquote>"I thought since the first tasks were easy, the rest would be too but it got really frustrating fast."</blockquote><figcaption>Pilot participant · debrief</figcaption></figure></div>
+      </div>
+
+      <div class="sub">
+        <h3>Four structural failures, ranked</h3>
+        <ol class="fails">
+          <li><span class="f-n" aria-hidden="true">01</span><div><div class="f-top"><h4>Terminology mismatch</h4><span class="sev sev--critical">Critical</span></div><p>"Gifts" triggered a shopping mental model, not class bundles. The page was in the nav. The label hid it.</p></div><span class="f-ev">Task 4</span></li>
+          <li><span class="f-n" aria-hidden="true">02</span><div><div class="f-top"><h4>False affordance</h4><span class="sev sev--critical">Critical</span></div><p>Animated cards looked clickable and weren't. Trust dropped on every page after.</p></div><span class="f-ev">Membership page</span></li>
+          <li><span class="f-n" aria-hidden="true">03</span><div><div class="f-top"><h4>A blocker revealed mid-journey</h4><span class="sev sev--critical">Critical</span></div><p>The in-person sign-up rule appeared only after people expected to finish online.</p></div><span class="f-ev">Membership page</span></li>
+          <li><span class="f-n" aria-hidden="true">04</span><div><div class="f-top"><h4>Density pushed people to the footer</h4><span class="sev sev--high">High</span></div><p>Key pages were missing from the main nav. People fell back on the FAQ, the footer, even Google.</p></div><span class="f-ev">Sitewide</span></li>
+        </ol>
+      </div>
+
+      <div class="sub">
+        <h3>In their words</h3>
+        <div class="quotes-slim">
+          <figure><blockquote>"I kept clicking things that looked interactive but weren't."</blockquote><figcaption>User test 2 · membership</figcaption></figure>
+          <figure><blockquote>"I seem to have the most luck looking at the menu at the bottom."</blockquote><figcaption>User test 2 · after the main nav failed</figcaption></figure>
+          <figure><blockquote>"What if I want a membership and start that day? I wouldn't even know to look at the agreement form."</blockquote><figcaption>User test 4 · membership</figcaption></figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 05 Outcome ========== -->
+  <section id="outcome" class="cs-section" aria-labelledby="h-outcome">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">05 · Outcome</p>
+        <h2 id="h-outcome">Four fixes, each traced to evidence</h2>
+        <p>Interest in Maker Works was real. Participants who failed four of five tasks still said they wanted to join. None of the fixes need major engineering. They need design priority.</p>
+      </div>
+
+      <ul class="trace">
+        <li><div><h4>100% of Task 4 failures went to Classes first</h4></div><span class="arrow" aria-hidden="true">→</span><div><h4>Rename Gifts to Packages, nested under Classes</h4><p class="muted">The single highest-leverage change.</p></div></li>
+        <li><div><h4>2 participants tried to sign up online</h4></div><span class="arrow" aria-hidden="true">→</span><div><h4>Put the in-person requirement at the top of Membership</h4><p class="muted">Frame it as step one. Make hover cards clickable or clearly static.</p></div></li>
+        <li><div><h4>3 link styles sitewide</h4></div><span class="arrow" aria-hidden="true">→</span><div><h4>One link style, one destination, one path</h4><p class="muted">Remove duplicate routes, keep nav visible, add active states.</p></div></li>
+        <li><div><h4>The footer was the recovery tool</h4></div><span class="arrow" aria-hidden="true">→</span><div><h4>Bring FAQ content into primary navigation</h4><p class="muted">Make the best self-service tool a first stop, not a last resort.</p></div></li>
+      </ul>
+
+      <div class="sub decision">
+        <h3>Since the study</h3>
+        <p style="max-width:62ch">Maker Works has since trimmed its main navigation from 11 items to 9.</p>
+        <div class="seg" data-toggle="mwhome" data-target="#mw-home" role="group" aria-label="Homepage version">
+          <button type="button" data-value="then" aria-pressed="true">April 2025</button>
+          <button type="button" data-value="now" aria-pressed="false">Today</button>
+        </div>
+        <div id="mw-home" style="max-width:860px">
+          <figure data-show="mwhome=then"><img class="shot" src="../images/maker-works/homepage-2025.jpg" alt="The Maker Works homepage in April 2025, with 11 navigation items." width="837" height="397" loading="lazy"><figcaption>April 2025: Home, FAQ, Classes, Membership, Tools, Tours, Meet the Makers, Gifts, Events, The Blog, Donate.</figcaption></figure>
+          <figure data-show="mwhome=now" hidden><img class="shot" src="../images/maker-works/homepage-today.jpg" alt="The Maker Works homepage today, with 9 items in the main navigation." width="810" height="399" loading="lazy"><figcaption>Today: Home, FAQ, Classes, Membership, Tools, Tours, Gifts, Community, Donate.</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="sub two-col">
+        <div>
+          <h3>What I took away</h3>
+          <ul class="notes">
+            <li>Terminology is navigation. The page was in the nav. The label broke the mental model first.</li>
+            <li>False affordance costs trust, not one task.</li>
+            <li>When the footer beats the main nav, fix the structure.</li>
+            <li>Heuristics before testing sharpen the test.</li>
+          </ul>
+        </div>
+        <div>
+          <h3>What I'd do differently</h3>
+          <ul class="notes">
+            <li>Test on mobile, where many visitors arrive from search.</li>
+            <li>Recruit existing members to compare first-visit friction.</li>
+            <li>Ask Maker Works staff why they chose "Gifts".</li>
+            <li>Run a team card sort to check my clustering for bias.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap next-cs">
+  <a href="wicir.html"><span aria-hidden="true">←</span> Previous: WICIR</a>
+  <a href="qr-menus.html">Next: QR Menus <span aria-hidden="true">→</span></a>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="signoff">Brought to you with curiosity and care <span class="sig">Srivardini Reddy</span></p>
+    <p class="muted a11y-hint">Change text size, contrast, spacing and motion from the round accessibility button, bottom right.</p>
+  </div>
+</footer>
+</body>
+</html>

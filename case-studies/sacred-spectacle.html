@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Sacred Becomes Spectacle: an IA study of two Ramayana films · Srivardini Reddy</title>
+<meta name="description" content="Case study: an information architecture study of two Ramayana films, 1958 and 2023, naming the three structural decisions behind a flattened character.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srivardini Reddy">
+<meta property="og:title" content="When the Sacred Becomes Spectacle: an IA study of two Ramayana films · Srivardini Reddy">
+<meta property="og:description" content="Case study: an information architecture study of two Ramayana films, 1958 and 2023, naming the three structural decisions behind a flattened character.">
+<meta property="og:url" content="https://vardiinii.github.io/case-studies/sacred-spectacle.html">
+<meta property="og:image" content="https://vardiinii.github.io/images/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Srivardini Reddy, UX researcher and designer. Designing products with the user at the center.">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var p={};try{p=JSON.parse(localStorage.getItem("sv-prefs"))||{}}catch(e){}var m=function(q){return window.matchMedia&&window.matchMedia(q).matches};d.dataset.size=p.size||"m";d.dataset.contrast=p.contrast||(m("(prefers-contrast: more)")?"high":"std");d.dataset.spacing=p.spacing||"std";d.dataset.motion=p.motion||(m("(prefers-reduced-motion: reduce)")?"reduce":"std")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body data-theme="sacred">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="band">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Srivardini <em>Reddy</em></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../work.html" aria-current="true">Work</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="cs-hero cs-hero-art">
+      <div style="display:grid;gap:1.25rem">
+        <p class="kicker">Case study 06 · Information architecture · When the sacred becomes spectacle</p>
+        <h1>An information architecture study of two Ramayana films, 65 years apart.</h1>
+        <p class="lede">I mapped every significant structural change between Sampoorna Ramayanam (1958) and Adipurush (2023), and named the three decisions costing a beloved character the complexity audiences always knew him to carry.</p>
+      </div>
+      <img class="art" src="../images/sacred-spectacle/ravana.png" alt="" width="600" height="634">
+    </div>
+    <div class="cs-hero" style="padding-top:0">
+      <dl class="cs-meta" style="margin-top:0">
+        <div><dt>My role</dt><dd>Researcher and analyst · solo</dd></div>
+        <div><dt>Scope</dt><dd>Two films, 1958 and 2023 · one character · information architecture</dd></div>
+        <div><dt>Tools</dt><dd>FigJam for the unit model · Bogost's unit operations, with McLuhan, Benjamin and Willis as lenses</dd></div>
+        <div><dt>Methods</dt><dd>Comparative close reading, unit operations modelling, qualitative evidence analysis</dd></div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<div class="chapters">
+  <div class="wrap">
+    <nav aria-label="Case study sections">
+      <ol>
+        <li><a href="#situation">Situation</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#model">Model</a></li>
+        <li><a href="#outcome">Takeaways</a></li>
+      </ol>
+    </nav>
+    <nav aria-label="Site shortcuts">
+      <ul class="chapters-site">
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../connect.html">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+  <!-- ========== 01 Situation ========== -->
+  <section id="situation" class="cs-section" aria-labelledby="h-situation">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">01 · Situation</p>
+        <h2 id="h-situation">Most IA problems live in digital products. This one lives in a blockbuster.</h2>
+        <p>Adipurush renamed Ravana, traded temple architecture for a gothic fortress, and swapped a devotional register for global spectacle. IA practitioners recognize the move: it redesigned a taxonomy without understanding what the old one was doing. Same story, same characters, same source text. No longer carrying what it was built to carry.</p>
+      </div>
+      <div class="grid grid-2" style="align-items:end">
+        <figure><img class="shot" src="../images/sacred-spectacle/poster-1958.jpg" alt="Black-and-white newspaper advertisement for Sampoorna Ramayanam, 1958, with the cast in costume." width="447" height="369" loading="lazy"><figcaption>1958 · Sampoorna Ramayanam</figcaption></figure>
+        <figure><img class="shot" src="../images/sacred-spectacle/poster-2023.jpg" alt="Poster for Adipurush, 2023: a bright, effects-heavy collage of the cast beneath a sky full of lightning." width="586" height="732" loading="lazy" style="max-width:340px"><figcaption>2023 · Adipurush</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 02 Problem ========== -->
+  <section id="problem" class="cs-section" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">02 · Problem</p>
+        <h2 id="h-problem">Audiences blamed Adipurush's CGI. The problem was structural.</h2>
+        <p>Ravana isn't a villain. He is a scholar-king who commits one act of adharma and watches everything unravel from it. This moral architecture is load-bearing.</p>
+      </div>
+      <p class="hmw"><span class="kicker">The question</span>Which structural units were redesigned, and what did the redesign cost?</p>
+
+      <div class="sub decision">
+        <h3>Same character, two worlds</h3>
+        <div class="seg" data-toggle="scene" data-target="#scenes" role="group" aria-label="Compare scenes">
+          <button type="button" data-value="throne" aria-pressed="true">The throne</button>
+          <button type="button" data-value="sita" aria-pressed="false">The approach to Sita</button>
+        </div>
+        <div id="scenes">
+          <div data-show="scene=throne" class="grid grid-2" style="align-items:start">
+            <figure><img class="shot" src="../images/sacred-spectacle/throne-1958.jpg" alt="1958, in black and white: Ravana stands before an ornately carved throne." width="661" height="609" loading="lazy"><figcaption><strong>1958 · Temple.</strong> A king within a cosmic order.</figcaption></figure>
+            <figure><img class="shot" src="../images/sacred-spectacle/throne-2023.jpg" alt="2023: Ravana lounges on a throne in a dark, blue-grey stone hall." width="757" height="528" loading="lazy"><figcaption><strong>2023 · Fortress.</strong> Power with no tradition behind it.</figcaption></figure>
+          </div>
+          <div data-show="scene=sita" class="grid grid-2" style="align-items:start" hidden>
+            <figure><img class="shot" src="../images/sacred-spectacle/sita-1958.jpg" alt="1958, in black and white: Ravana approaches Sita in a garden." width="760" height="587" loading="lazy"><figcaption><strong>1958 · The garden. A choice.</strong> A king in a garden, making a wrong one.</figcaption></figure>
+            <figure><img class="shot" src="../images/sacred-spectacle/sita-2023.jpg" alt="2023: Ravana, in dark armour, confronts Sita among grey rock ruins." width="555" height="619" loading="lazy"><figcaption><strong>2023 · The ruins. A threat.</strong> A predator in ruins, claiming a victim.</figcaption></figure>
+          </div>
+        </div>
+      </div>
+
+      <div class="sub grid grid-2">
+        <div class="card">
+          <p class="step-badge">1958 · The dharmic framework</p>
+          <ul class="notes">
+            <li>Dharma holds the universe in order. Every being has a nature, a role, a place.</li>
+            <li>Deviation is adharma: not evil, a structural rupture.</li>
+            <li>Ravana is a scholar, a devoted king, a worshipper of Shiva. His one flaw is desire.</li>
+            <li>One act of adharma destroys everything. The 1958 audience lived inside this framework.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <p class="step-badge">2023 · What replaced it</p>
+          <ul class="notes">
+            <li>A good and evil binary, readable by a global audience.</li>
+            <li>Visual coding does the moral work.</li>
+            <li>Complexity needs context, and the context was removed.</li>
+            <li>What remains isn't a simplified Ravana. It is a different character.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 03 Process ========== -->
+  <section id="process" class="cs-section" aria-labelledby="h-process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">03 · Process</p>
+        <h2 id="h-process">Breaking both films into units with Bogost's unit operations</h2>
+        <p>Ian Bogost treats any designed artifact as a system of discrete, interacting units, each carrying meaning alone and in relation to the rest. I broke both films into units and analyzed each one, instead of judging either film whole.</p>
+      </div>
+      <ul class="moments">
+        <li><h4>It forced specificity</h4><p>Name the changed unit, not "Ravana felt different".</p></li>
+        <li><h4>It made the shift readable</h4><p>A designed system, not vague cultural drift.</p></li>
+        <li><h4>It joined three lenses</h4><p>McLuhan, Benjamin and Willis, connected into one architecture.</p></li>
+      </ul>
+
+      <div class="sub">
+        <h3 style="margin-bottom:1rem">How the analysis developed</h3>
+        <ol class="flow-list">
+          <li><div><h4>Close reading</h4><p class="muted">Scene by scene across both films, logging four unit categories: medium register, character architecture, visual grammar, role of music.</p></div></li>
+          <li><div><h4>Theoretical mapping</h4><p class="muted">Matched each mechanism to the theory describing it most precisely, not the one confirming a hunch.</p></div></li>
+          <li><div><h4>Model design</h4><p class="muted">Treated the transformation layer as a structural node in its own right, not an annotation.</p></div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 04 Model ========== -->
+  <section id="model" class="cs-section" aria-labelledby="h-model">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">04 · The model</p>
+        <h2 id="h-model">How three structural units turned Ravana into Lankesh</h2>
+        <p>Switch between the films and watch each unit change.</p>
+      </div>
+      <div class="decision">
+        <div class="seg" data-toggle="era" data-target="#units" role="group" aria-label="Film">
+          <button type="button" data-value="y1958" aria-pressed="true">1958 · Sampoorna Ramayanam</button>
+          <button type="button" data-value="y2023" aria-pressed="false">2023 · Adipurush</button>
+        </div>
+        <div id="units" class="units" aria-live="polite">
+          <div class="unit">
+            <p class="lens">Name collapse<span>Willis: ontological designing</span></p>
+            <p class="val"><span data-show="era=y1958">Ravana<small>A cosmological name. Earned, dense with meaning.</small></span><span data-show="era=y2023" hidden>Lankesh<small>A geographical name. Descriptive, flat.</small></span></p>
+          </div>
+          <div class="unit">
+            <p class="lens">Visual recoding<span>McLuhan: the medium is the message</span></p>
+            <p class="val"><span data-show="era=y1958">Temple · garden · kingdom<small>Sacred order, life, royal legitimacy.</small></span><span data-show="era=y2023" hidden>Fortress · ruins · gothic<small>Power without tradition. Evil coded in advance.</small></span></p>
+          </div>
+          <div class="unit">
+            <p class="lens">Aura loss<span>Benjamin: aura and reproduction</span></p>
+            <p class="val"><span data-show="era=y1958">Dharmic complexity<small>Great and wrong at once. Ambiguity held open.</small></span><span data-show="era=y2023" hidden>Binary villain<small>Wrong, visually confirmed. Ambiguity resolved.</small></span></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="sub">
+        <ul class="moments">
+          <li><h4>Name collapse</h4><p>Ravana to Lankesh redesigns what kind of character he is allowed to be. A cosmological name places its bearer beyond human judgment. A geographical one doesn't. In UX terms: relabelling a nav item when users hold a different mental model. The taxonomy breaks before they reach the content.</p></li>
+          <li><h4>Visual recoding</h4><p>Temple, garden and practical costume kept Ravana inside a sacred order he belonged to, even as he broke it. Fortress and gothic darkness settle the moral question before the story asks it.</p></li>
+          <li><h4>Aura loss at scale</h4><p>Either change alone might be absorbed. Together they strip the tie to tradition, the source of his tragedy's weight. The backlash was the felt absence of what the character had always carried.</p></li>
+        </ul>
+      </div>
+
+      <div class="sub">
+        <h3>The full model</h3>
+        <figure>
+          <a class="zoom" href="../images/sacred-spectacle/model.jpg"><img class="shot" src="../images/sacred-spectacle/model.jpg" alt="Tree diagram of the unit operations model, branching from the study down to the units compared in each film." width="1917" height="996" loading="lazy"></a>
+          <figcaption>Both films as systems of units, with the transformation layer between them. Enlarge to read the detail.</figcaption>
+        </figure>
+      </div>
+
+      <div class="sub">
+        <p class="pull">His name went from cosmological to geographical. His throne went from temple to fortress. His approach to Sita went <em>from a choice to a threat.</em></p>
+        <p style="margin-top:1rem;max-width:60ch">None of it was accidental. Each decision reflects an assumption about who the audience is, what the medium requires, and what the story is for.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 05 Takeaways ========== -->
+  <section id="outcome" class="cs-section" aria-labelledby="h-outcome">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">05 · Takeaways</p>
+        <h2 id="h-outcome">Five lessons from two films for IA and UX practice</h2>
+      </div>
+      <ol class="fails">
+        <li><span class="f-n" aria-hidden="true">01</span><div><div class="f-top"><h4>The smallest unit often carries the most weight</h4></div><p>A name change is foundational, not cosmetic.</p></div></li>
+        <li><span class="f-n" aria-hidden="true">02</span><div><div class="f-top"><h4>The medium is a participant, not a container</h4></div><p>Change the register and you change the complexity allowed.</p></div></li>
+        <li><span class="f-n" aria-hidden="true">03</span><div><div class="f-top"><h4>Aura loss is a systems failure</h4></div><p>Treating symptoms produces better-looking failures.</p></div></li>
+        <li><span class="f-n" aria-hidden="true">04</span><div><div class="f-top"><h4>Complexity needs scaffolding</h4></div><p>Remove the framework and people lose their way, no matter how clear each element is.</p></div></li>
+        <li><span class="f-n" aria-hidden="true">05</span><div><div class="f-top"><h4>IA is not only a digital discipline</h4></div><p>Every system organizing meaning decides what its users reach.</p></div></li>
+      </ol>
+    </div>
+  </section>
+</main>
+
+<div class="wrap next-cs">
+  <a href="passiton.html"><span aria-hidden="true">←</span> Previous: PassItOn</a>
+  <a href="../work.html">All work <span aria-hidden="true">→</span></a>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="signoff">Brought to you with curiosity and care <span class="sig">Srivardini Reddy</span></p>
+    <p class="muted a11y-hint">Change text size, contrast, spacing and motion from the round accessibility button, bottom right.</p>
+  </div>
+</footer>
+</body>
+</html>

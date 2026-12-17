@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connect · Srivardini Reddy</title>
+<meta name="description" content="Get in touch with Srivardini Reddy about UX research, design and product roles.">
+<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srivardini Reddy">
+<meta property="og:title" content="Connect · Srivardini Reddy">
+<meta property="og:description" content="Get in touch with Srivardini Reddy about UX research, design and product roles.">
+<meta property="og:url" content="https://vardiinii.github.io/connect.html">
+<meta property="og:image" content="https://vardiinii.github.io/images/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Srivardini Reddy, UX researcher and designer. Designing products with the user at the center.">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var p={};try{p=JSON.parse(localStorage.getItem("sv-prefs"))||{}}catch(e){}var m=function(q){return window.matchMedia&&window.matchMedia(q).matches};d.dataset.size=p.size||"m";d.dataset.contrast=p.contrast||(m("(prefers-contrast: more)")?"high":"std");d.dataset.spacing=p.spacing||"std";d.dataset.motion=p.motion||(m("(prefers-reduced-motion: reduce)")?"reduce":"std")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="wrap">
+  <header class="site-header">
+    <a class="brand" href="index.html">Srivardini <em>Reddy</em></a>
+    <nav class="site-nav" aria-label="Main">
+      <ul>
+        <li><a href="work.html">Work</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="connect.html" aria-current="page">Connect</a></li>
+      </ul>
+    </nav>
+  </header>
+</div>
+
+<main id="main" class="wrap connect">
+  <section aria-labelledby="connect-title">
+    <p class="kicker">Connect</p>
+    <h1 id="connect-title" style="margin-top:.6rem">Let's talk.</h1>
+    <p class="lede" style="margin-top:1rem">I'm open to UX research, UX design and product roles. Write to me directly, or leave a note and I'll reply.</p>
+
+    <div class="email-block">
+      <a href="mailto:vardini@umich.edu">vardini@umich.edu</a>
+      <button type="button" class="btn btn--ghost" data-copy="vardini@umich.edu" aria-describedby="copy-status">Copy email</button>
+    </div>
+    <p id="copy-status" class="muted" role="status" style="margin-top:.6rem;min-height:1.6em"></p>
+
+    <ul class="stack" style="list-style:none;margin-top:1.5rem">
+      <li><a href="https://www.linkedin.com/in/vardini" style="font-weight:700">LinkedIn: Srivardini Reddy</a></li>
+    </ul>
+  </section>
+
+  <section aria-labelledby="form-title">
+    <div class="card">
+      <h2 id="form-title" style="font-size:clamp(1.6rem,3vw,2.1rem)">Leave a message</h2>
+      <p class="muted" style="margin:.4rem 0 1.5rem">Fields marked required need an answer. Everything else is optional.</p>
+
+      <!-- Messages go through Formspree (formspree.io) to the email on that account. -->
+      <form id="connect-form" class="form" action="https://formspree.io/f/xoewlrqa" method="POST" data-email="vardini@umich.edu" novalidate>
+        <div class="field">
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" autocomplete="name">
+        </div>
+
+        <div class="field">
+          <label for="contact">Email or phone number (required)</label>
+          <p class="hint" id="contact-hint">So I know where to reply. For a phone number, include the country code.</p>
+          <input id="contact" name="contact" type="text" autocomplete="email" inputmode="email" required aria-required="true" aria-describedby="contact-hint contact-error">
+          <p class="error" id="contact-error"></p>
+        </div>
+
+        <div class="field">
+          <label for="message">Message (required)</label>
+          <textarea id="message" name="message" required aria-required="true" aria-describedby="message-error"></textarea>
+          <p class="error" id="message-error"></p>
+        </div>
+
+        <div class="hp" aria-hidden="true">
+          <label for="gotcha">Leave this field empty</label>
+          <input id="gotcha" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+        </div>
+
+        <button class="btn" type="submit" style="justify-self:start">Send message</button>
+        <p id="form-status" class="form-status" role="status" tabindex="-1"></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="signoff">Brought to you with curiosity and care <span class="sig">Srivardini Reddy</span></p>
+    <p class="muted a11y-hint">Change text size, contrast, spacing and motion from the round accessibility button, bottom right.</p>
+  </div>
+</footer>
+</body>
+</html>

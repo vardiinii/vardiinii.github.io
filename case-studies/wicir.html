@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WICIR: a bilingual website redesign · Srivardini Reddy</title>
+<meta name="description" content="Case study: a bilingual redesign of an immigrant rights nonprofit's website so people in crisis reach help first.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srivardini Reddy">
+<meta property="og:title" content="WICIR: a bilingual website redesign · Srivardini Reddy">
+<meta property="og:description" content="Case study: a bilingual redesign of an immigrant rights nonprofit's website so people in crisis reach help first.">
+<meta property="og:url" content="https://vardiinii.github.io/case-studies/wicir.html">
+<meta property="og:image" content="https://vardiinii.github.io/images/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Srivardini Reddy, UX researcher and designer. Designing products with the user at the center.">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var p={};try{p=JSON.parse(localStorage.getItem("sv-prefs"))||{}}catch(e){}var m=function(q){return window.matchMedia&&window.matchMedia(q).matches};d.dataset.size=p.size||"m";d.dataset.contrast=p.contrast||(m("(prefers-contrast: more)")?"high":"std");d.dataset.spacing=p.spacing||"std";d.dataset.motion=p.motion||(m("(prefers-reduced-motion: reduce)")?"reduce":"std")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body data-theme="wicir">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="band">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Srivardini <em>Reddy</em></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../work.html" aria-current="true">Work</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="cs-hero">
+      <p class="kicker">Case study 01 · Nonprofit website redesign</p>
+      <h1>Redesigning WICIR's bilingual website to put help for immigrant families ahead of fundraising.</h1>
+      <p class="lede">WICIR, the Washtenaw Interfaith Coalition for Immigrant Rights, supports immigrant families with legal guidance, emergency response and community resources. Its website pushed people in crisis toward donating. As research lead, I helped rebuild it around the people who need help.</p>
+      <dl class="cs-meta">
+        <div><dt>My role</dt><dd>Research lead and product designer</dd></div>
+        <div><dt>Scope</dt><dd>Bilingual nonprofit website · 20+ pages audited · 8 usability participants</dd></div>
+        <div><dt>Tools</dt><dd>Figma, FigJam, Google Forms, Zoom</dd></div>
+        <div><dt>Methods</dt><dd>Interviews, usability testing, content audit, open card sort</dd></div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<div class="chapters">
+  <div class="wrap">
+    <nav aria-label="Case study sections">
+      <ol>
+        <li><a href="#situation">Situation</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#outcome">Outcome</a></li>
+      </ol>
+    </nav>
+    <nav aria-label="Site shortcuts">
+      <ul class="chapters-site">
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../connect.html">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+  <!-- ========== 01 Situation ========== -->
+  <section id="situation" class="cs-section" aria-labelledby="h-situation">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">01 · Situation</p>
+        <h2 id="h-situation">One website, two different visitors</h2>
+        <p>The Washtenaw Interfaith Coalition for Immigrant Rights runs on volunteers and donations. Its website has two jobs: connect immigrants with urgent help, and give supporters a reason to give. It was failing at both.</p>
+      </div>
+
+      <div class="glance">
+        <div class="card"><h3>The organization</h3><p>A volunteer-run coalition in Washtenaw County, Michigan, offering legal guidance, an emergency hotline and community support.</p></div>
+        <div class="card"><h3>The brief</h3><p>Improve access to urgent help, simplify navigation, and build trust with donors and volunteers.</p></div>
+        <div class="card"><h3>What I owned</h3><p>I led the research, from planning through the content audit and card sort, then turned what we found into the navigation structure and the homepage and donation wireframes.</p></div>
+      </div>
+
+      <div class="sub">
+        <h3>Two people the site had to serve</h3>
+        <div class="grid grid-2">
+          <div class="card persona">
+            <h3>The person in crisis</h3>
+            <p class="who">Immigrant · Spanish speaker</p>
+            <p>Relies on community groups for legal help and safety information. Not comfortable in English. Turns to trusted sources when something goes wrong.</p>
+            <p class="pull" style="font-size:1.35rem;margin-top:1rem"><em>"I want to find help and information immediately when I need it."</em></p>
+          </div>
+          <div class="card persona">
+            <h3>The supporter</h3>
+            <p class="who">Community member · donor</p>
+            <p>Wants to back the local immigrant community. Found WICIR online but did not know where the money goes.</p>
+            <p class="pull" style="font-size:1.35rem;margin-top:1rem"><em>"I want to help, but I need to know what my money actually does."</em></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 02 Problem ========== -->
+  <section id="problem" class="cs-section" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">02 · Problem</p>
+        <h2 id="h-problem">The site wasn't working for anyone who needed it</h2>
+        <p>This is the homepage we started from. Tap each number to see what research found.</p>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <div class="hotspots" data-hotspots>
+          <img class="shot" src="../images/wicir/original-homepage.jpg" alt="The original WICIR homepage: a mission banner over a painted globe, three equal cards for Learn about WICIR, Donate now and Obtén apoyo, a fundraiser card, and the emergency number in red in the dark footer." width="1200" height="1612">
+          <button type="button" class="hotspot" style="--x:84%;--y:4.6%" aria-label="Finding 1: vague navigation labels" data-title="Vague navigation labels" data-text="Labels like Learn More and Obtén Apoyo gave no hint of what sat behind them. People guessed, then backtracked.">1</button>
+          <button type="button" class="hotspot" style="--x:50%;--y:21%" aria-label="Finding 2: no clear purpose" data-title="No clear purpose" data-text="The banner opened with a mission statement. It never said who the site was for or what a visitor does here.">2</button>
+          <button type="button" class="hotspot" style="--x:22%;--y:40%" aria-label="Finding 3: English only" data-title="English only" data-text="Most content existed only in English. Spanish speakers, the people most in need, did not find help.">3</button>
+          <button type="button" class="hotspot" style="--x:60%;--y:55%" aria-label="Finding 4: no proof of trust" data-title="No proof of trust" data-text="A fundraiser card asked for money with no breakdown, no faces and no sign of who runs the organization.">4</button>
+          <button type="button" class="hotspot" style="--x:14%;--y:87.4%" aria-label="Finding 5: emergency contact buried" data-title="Emergency contact buried" data-text="The emergency hotline sat in the footer, below everything else on the page.">5</button>
+        </div>
+        <div>
+          <div class="hotspot-note card" aria-live="polite"></div>
+          <div class="stats" style="margin-top:1.5rem">
+            <div class="stat"><p class="num">6</p><p class="lbl">user interviews conducted to understand what people needed from the site and what made them trust it</p></div>
+            <div class="stat"><p class="num">8</p><p class="lbl">people took part in usability tests of the original site: 4 immigrants and 4 donors</p></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>In their words</h3>
+        <div class="quotes-slim">
+          <figure><blockquote>"I see this page and I don't really know what to click first."</blockquote><figcaption>Participant 1 · usability test</figcaption></figure>
+          <figure><blockquote>"If it's an emergency site, it should kind of show me, here's what to do now."</blockquote><figcaption>Participant 3 · usability test</figcaption></figure>
+          <figure><blockquote>"My English is not good. I need someone to help me navigate this website."</blockquote><figcaption>Participant 8 · usability test</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>Three design challenges</h3>
+        <div class="stack">
+          <p class="hmw"><span class="kicker">Challenge 01 · Structure</span>How might we organize WICIR's information so both immigrants and donors find what they need?</p>
+          <p class="hmw"><span class="kicker">Challenge 02 · Safety</span>How might we create a space where people in crisis feel safe enough to reach out?</p>
+          <p class="hmw"><span class="kicker">Challenge 03 · Trust</span>How might we build enough trust for donors to feel their contribution makes a real difference?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 03 Process ========== -->
+  <section id="process" class="cs-section" aria-labelledby="h-process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">03 · Process</p>
+        <h2 id="h-process">Structure before screens</h2>
+        <p>The site had grown page by page for years. Pages repeated, labels drifted and emergency content was scattered. Before touching visuals, I needed to know what was there and how people expected it to be grouped.</p>
+      </div>
+
+      <div class="stepper" data-tabs>
+        <div role="tablist" aria-label="Process steps">
+          <button role="tab" id="t-audit" aria-controls="p-audit" aria-selected="true"><span class="step-n">1</span> Content audit</button>
+          <button role="tab" id="t-sort" aria-controls="p-sort" aria-selected="false"><span class="step-n">2</span> Open card sort</button>
+          <button role="tab" id="t-it" aria-controls="p-it" aria-selected="false"><span class="step-n">3</span> Two navigation rounds</button>
+        </div>
+
+        <div role="tabpanel" id="p-audit" aria-labelledby="t-audit" tabindex="0">
+          <div class="grid grid-2" style="align-items:start">
+            <div class="stack">
+              <span class="step-badge">Map what exists</span>
+              <p class="pull">20+ pages <span aria-hidden="true">→</span> <em>12 core pages</em></p>
+              <p>I mapped every page, marked duplicates and outdated content, and found the important pages buried under vague parents.</p>
+            </div>
+            <a class="zoom" href="../images/wicir/content-audit.webp"><img class="shot" src="../images/wicir/content-audit.webp" alt="Content audit map of the WICIR website, showing every page grouped under its parent, with duplicates and outdated pages marked." loading="lazy"></a>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="p-sort" aria-labelledby="t-sort" tabindex="0" hidden>
+          <div class="grid grid-2" style="align-items:end">
+            <div class="stack">
+              <span class="step-badge">Let people group it</span>
+              <p class="pull"><em>7 of 8</em> participants made four groups.</p>
+              <p>Eight participants sorted the 12 core pages. The number of groups matched. The logic behind them split completely, depending on who was sorting. Flip each card to see how.</p>
+              <p class="muted">One navigation had to serve both mindsets.</p>
+            </div>
+            <div class="flips">
+              <div class="flip-card flip--imm" data-flip>
+                <div class="faces">
+                  <div class="face front"><p class="who">Immigrants</p><p>People looking for help</p></div>
+                  <div class="face back is-off" id="flip-imm" aria-hidden="true"><p class="kicker">Immigrants</p><p>They grouped by urgency: Emergency help, Know your case. They were trying to solve a specific problem, quickly.</p></div>
+                </div>
+                <button type="button" class="btn" aria-expanded="false" aria-controls="flip-imm" data-back-label="Flip back">See their groups</button>
+              </div>
+              <div class="flip-card flip--don" data-flip>
+                <div class="faces">
+                  <div class="face front"><p class="who">Donors</p><p>People looking to give</p></div>
+                  <div class="face back is-off" id="flip-don" aria-hidden="true"><p class="kicker">Donors</p><p>They grouped by topic: Help Now, Learn and Understand. They thought about the site structurally.</p></div>
+                </div>
+                <button type="button" class="btn" aria-expanded="false" aria-controls="flip-don" data-back-label="Flip back">See their groups</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div role="tabpanel" id="p-it" aria-labelledby="t-it" tabindex="0" hidden>
+          <span class="step-badge">Build, test, rename</span>
+          <p style="margin:.75rem 0 1rem">Switch between versions. Highlighted items changed in this round.</p>
+          <div class="seg" data-toggle="nav" data-target="#wicir-nav" role="group" aria-label="Navigation version">
+            <button type="button" data-value="orig" aria-pressed="true">Original</button>
+            <button type="button" data-value="it1" aria-pressed="false">Iteration 1</button>
+            <button type="button" data-value="it2" aria-pressed="false">Iteration 2</button>
+          </div>
+
+          <div id="wicir-nav" style="margin-top:1.25rem">
+            <div data-show="nav=orig">
+              <div class="mock" aria-label="Original navigation" role="img">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body">
+                  <div class="mock-nav"><span class="logo">WICIR</span><span>WICIR - HOME</span><span>DONATE NOW</span><span>LEARN MORE ▾</span><span>OBTÉN APOYO ▾</span><span>⌕</span></div>
+                </div>
+              </div>
+              <ul class="notes bad">
+                <li>Four vague labels, one of them in Spanish only.</li>
+                <li>Donate sits second in line. Help has no label of its own.</li>
+                <li>No search, no hotline, no language switch.</li>
+              </ul>
+            </div>
+
+            <div data-show="nav=it1" hidden>
+              <div class="mock" aria-label="Iteration 1 navigation" role="img">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body">
+                  <div class="mock-nav"><span class="logo">WICIR</span><span class="search changed">Search for…</span><span class="changed">☎ Hotline</span><span class="pill changed">EN | ES</span></div>
+                  <div class="mock-links"><span>About Us</span><span class="changed">Urgent Support ▾</span><span class="changed">Immigration Resources ▾</span><span class="changed">Student Resources</span><span>Community Involvement</span><span class="pill changed">Donate</span><span class="pill solid changed">Get Help</span></div>
+                </div>
+              </div>
+              <figure style="margin-top:1rem"><img class="shot" src="../images/wicir/nav-iteration-1.png" alt="Iteration 1 header as designed: search, WICIR logo, hotline number, an EN and ES switch, and links for About Us, Urgent Support, Immigration Resources, Student Resources and Community Involvement, with Donate and Get Help buttons." width="1264" height="108" loading="lazy"><figcaption>Iteration 1, as designed.</figcaption></figure>
+              <ul class="notes">
+                <li>Five top-level sections, matched to how both groups sorted.</li>
+                <li>Urgent Support groups the crisis pages: hotline, what to do if officers stop you, check-ins, finding detained loved ones.</li>
+                <li>Search, hotline and an English and Spanish switch move into the header. Get Help gets its own button.</li>
+              </ul>
+            </div>
+
+            <div data-show="nav=it2" hidden>
+              <div class="mock" aria-label="Iteration 2 navigation" role="img">
+                <div class="mock-bar"><i></i><i></i><i></i></div>
+                <div class="mock-body">
+                  <div class="mock-nav"><span class="logo">WICIR</span><span class="search">Search for…</span><span>☎ Hotline</span><span class="pill changed">English ▾</span></div>
+                  <div class="mock-links"><span>About Us</span><span>Urgent Support ▾</span><span class="changed">Immigration Guide ▾</span><span class="changed">College Guide</span><span>Community Involvement</span><span class="pill">Donate</span><span class="pill solid">Get Help</span></div>
+                </div>
+              </div>
+              <figure style="margin-top:1rem"><img class="shot" src="../images/wicir/nav-iteration-2.png" alt="Iteration 2 header as designed: the same layout with an English language menu, and Immigration Guide and College Guide in place of the two Resources links." width="1270" height="110" loading="lazy"><figcaption>Iteration 2, as designed.</figcaption></figure>
+              <ul class="notes">
+                <li>"Resources" confused people. They expected lawyers and services, and found instructions. "Guide" says there are steps to follow.</li>
+                <li>"College Guide" names what the student section holds.</li>
+                <li>Few people noticed the EN and ES pill. A labelled language menu replaced it.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 04 Solution ========== -->
+  <section id="solution" class="cs-section" aria-labelledby="h-solution">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">04 · Solution</p>
+        <h2 id="h-solution">Support first, then trust, then giving</h2>
+        <p>In a first-click test, most people went to the donation path even when their task was to get help. The homepage was steering them. We reordered it.</p>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <div class="decision">
+          <h3>The homepage, reordered</h3>
+          <div class="seg" data-toggle="home" data-target="#wicir-home" role="group" aria-label="Homepage version">
+            <button type="button" data-value="before" aria-pressed="true">Before</button>
+            <button type="button" data-value="after" aria-pressed="false">After</button>
+          </div>
+          <div id="wicir-home">
+            <div data-show="home=before">
+              <ol class="flow-list">
+                <li><div><h4>Mission banner</h4><p class="muted">A paragraph about the mission, with a Read More button.</p></div></li>
+                <li><div><h4>Three equal cards</h4><p class="muted">Learn about WICIR, Donate now, Obtén apoyo. Help and giving share the same weight.</p></div></li>
+                <li><div><h4>Fundraiser card</h4><p class="muted">A progress bar and a yellow Donate button.</p></div></li>
+                <li><div><h4>Footer</h4><p class="muted">The emergency hotline, at the bottom of the page.</p></div></li>
+              </ol>
+            </div>
+            <div data-show="home=after" hidden>
+              <ol class="flow-list">
+                <li><div><h4>Get Help, first</h4><p class="muted">"Standing Up for Immigrant Families and Their Rights." One main action: Get Help.</p></div></li>
+                <li><div><h4>Urgent tasks</h4><p class="muted">Immigration check-in, find detained loved ones, pay an immigration bond. The most common needs, one tap away.</p></div></li>
+                <li><div><h4>What WICIR helps with</h4><p class="muted">A 24/7 emergency hotline, legal support and know-your-rights guides, visible without searching.</p></div></li>
+                <li><div><h4>Proof, then giving</h4><p class="muted">Impact numbers, the people behind the work, then a clear donation block.</p></div></li>
+              </ol>
+            </div>
+          </div>
+        </div>
+        <figure style="max-width:440px">
+          <a class="zoom" href="../images/wicir/homepage-annotated.png"><img class="shot" src="../images/wicir/homepage-annotated.png" alt="The redesigned WICIR homepage with three highlighted areas: the headline Standing Up for Immigrant Families and Their Rights with a Get Help button, a row of urgent tasks (immigration check-in, find detained loved ones, pay an immigration bond), and a What Can We Help You With section led by a 24/7 emergency hotline card." width="418" height="559" loading="lazy"></a>
+          <figcaption>The redesigned homepage. Highlighted: Get Help first, urgent tasks next, then what WICIR helps with.</figcaption>
+        </figure>
+      </div>
+
+      <div class="sub">
+        <h3>Building donor trust</h3>
+        <div class="quotes-slim">
+          <figure><blockquote>"If I give $50, does it go to a lawyer? Food? I genuinely have no idea."</blockquote><figcaption>Donor participant</figcaption></figure>
+          <figure><blockquote>"How do I know this is legitimate? Who is actually running this?"</blockquote><figcaption>Donor participant</figcaption></figure>
+        </div>
+        <p style="margin-top:1.5rem;max-width:64ch">Donor participants raised two doubts: where the money goes, and who runs the organization. Here is what the original site showed them, and what the redesign shows instead.</p>
+        <div style="margin-top:1.25rem">
+          <div class="trace-head" aria-hidden="true"><span>On the original site</span><span>In the redesign</span></div>
+          <ul class="trace">
+            <li><div><h4>No financial transparency</h4><p class="muted">The only ask was a fundraiser card with a progress bar and a Donate button. It never said what a gift pays for, never reported back on past campaigns, and gave donors no sense of impact.</p></div><span class="arrow" aria-hidden="true">→</span><div><h4>Preset amounts and a fund breakdown</h4><p class="muted">Donors pick $10, $25, $50, $100 or their own amount. A chart beside the form shows how each gift splits between immigrant community support, outreach and running costs.</p></div></li>
+            <li><div><h4>No human presence</h4><p class="muted">No faces, no names and no stories. Nothing on the page showed the volunteers, lawyers and partners doing the work.</p></div><span class="arrow" aria-hidden="true">→</span><div><h4>Real people and real numbers</h4><p class="muted">Impact numbers come first: people supported, hotline calls answered, volunteers engaged. Then a photo of the people and partners behind the work, and three ways to get involved: donate, volunteer or partner.</p></div></li>
+          </ul>
+        </div>
+        <div class="phones" style="margin-top:1.75rem">
+          <figure style="flex:1 1 320px;max-width:460px">
+            <a class="zoom" href="../images/wicir/giving-section.png"><img class="shot" src="../images/wicir/giving-section.png" alt="The redesigned giving section, close up: impact numbers for immigrants supported, hotline calls and volunteers, a Support immigrant rights block with $10, $25, $50, $100 and Other amounts, a donut chart of where gifts go, and an FAQ." width="749" height="857" loading="lazy"></a>
+            <figcaption>The giving section, close up: impact numbers, preset amounts, where each gift goes and answers to common questions.</figcaption>
+          </figure>
+          <figure style="flex:0 1 300px;max-width:363px">
+            <a class="zoom" href="../images/wicir/impact-final.png"><img class="shot" src="../images/wicir/impact-final.png" alt="The redesigned impact section with highlighted areas: impact numbers on a dark band, a photo of the people and partners behind WICIR, Get Involved cards for donors, volunteers and partners, and the donation block with its fund breakdown." width="363" height="746" loading="lazy"></a>
+            <figcaption>The full impact section: the people behind the work and three ways to get involved come before the ask.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 05 Outcome ========== -->
+  <section id="outcome" class="cs-section" aria-labelledby="h-outcome">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">05 · Outcome</p>
+        <h2 id="h-outcome">After the navigation redesign</h2>
+      </div>
+      <div class="stats">
+        <div class="stat"><p class="num">40%</p><p class="lbl">less time to find resources</p></div>
+        <div class="stat"><p class="num">6/6</p><p class="lbl">switched language without help</p></div>
+        <div class="stat"><p class="num">5/6</p><p class="lbl">predicted section contents correctly</p></div>
+      </div>
+
+      <div class="sub">
+        <h3>What I learned</h3>
+        <div class="two-col">
+          <div class="plain-list"><p><strong>Research with people at risk needs extra care.</strong> Working with undocumented immigrants changed how I recruit, ask and store answers. People share only when they feel safe.</p></div>
+          <div class="plain-list"><p><strong>Let users shape the structure.</strong> People already know how they group information. The card sort gave me the structure. I looked for the pattern instead of inventing one.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap next-cs">
+  <a href="../work.html"><span aria-hidden="true">←</span> All work</a>
+  <a href="maker-works.html">Next: Maker Works <span aria-hidden="true">→</span></a>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="signoff">Brought to you with curiosity and care <span class="sig">Srivardini Reddy</span></p>
+    <p class="muted a11y-hint">Change text size, contrast, spacing and motion from the round accessibility button, bottom right.</p>
+  </div>
+</footer>
+</body>
+</html>

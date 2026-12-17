@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR Menus: accessibility as the starting point · Srivardini Reddy</title>
+<meta name="description" content="Case study: an accessibility-first redesign of restaurant QR ordering, built on 14 interviews, 22 observed orders and WCAG 2.2 AA.">
+<link rel="icon" href="../images/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Srivardini Reddy">
+<meta property="og:title" content="QR Menus: accessibility as the starting point · Srivardini Reddy">
+<meta property="og:description" content="Case study: an accessibility-first redesign of restaurant QR ordering, built on 14 interviews, 22 observed orders and WCAG 2.2 AA.">
+<meta property="og:url" content="https://vardiinii.github.io/case-studies/qr-menus.html">
+<meta property="og:image" content="https://vardiinii.github.io/images/share-card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Srivardini Reddy, UX researcher and designer. Designing products with the user at the center.">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function(){var d=document.documentElement;d.classList.add("js");var p={};try{p=JSON.parse(localStorage.getItem("sv-prefs"))||{}}catch(e){}var m=function(q){return window.matchMedia&&window.matchMedia(q).matches};d.dataset.size=p.size||"m";d.dataset.contrast=p.contrast||(m("(prefers-contrast: more)")?"high":"std");d.dataset.spacing=p.spacing||"std";d.dataset.motion=p.motion||(m("(prefers-reduced-motion: reduce)")?"reduce":"std")})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400;1,500&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap">
+<link rel="stylesheet" href="../css/site.css">
+<script src="../js/site.js" defer></script>
+</head>
+<body data-theme="qr">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<div class="band">
+  <div class="wrap">
+    <header class="site-header">
+      <a class="brand" href="../index.html">Srivardini <em>Reddy</em></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="../work.html" aria-current="true">Work</a></li>
+          <li><a href="../blog.html">Blog</a></li>
+          <li><a href="../connect.html">Connect</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <div class="cs-hero cs-hero-art">
+      <div style="display:grid;gap:1.25rem">
+        <p class="kicker">Case study 03 · Accessibility-first redesign</p>
+        <h1>An accessibility-first redesign of restaurant QR menus.</h1>
+        <p class="lede">QR menus left diners with low vision, food allergies, dyslexia or attention differences squinting, zooming in public or handing their phone away. I took the redesign from zero to prototype, built on 14 intercept interviews, 22 observed orders, a four-platform audit and WCAG 2.2 Level AA.</p>
+      </div>
+      <img class="art" src="../images/qr-menus/table-tent-hero.jpg" alt="A black table tent printed with a QR code and the words Use your smartphone camera to scan to view menus." width="700" height="701">
+    </div>
+    <div class="cs-hero" style="padding-top:0">
+      <dl class="cs-meta" style="margin-top:0">
+        <div><dt>My role</dt><dd>End-to-end UX designer · independent</dd></div>
+        <div><dt>Scope</dt><dd>Mobile QR ordering · iOS and Android · WCAG 2.2 AA</dd></div>
+        <div><dt>Tools</dt><dd>Figma, FigJam, Google Sheets, a colour contrast checker</dd></div>
+        <div><dt>Methods</dt><dd>Intercept interviews, field observation, competitive audit, prototyping</dd></div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<div class="chapters">
+  <div class="wrap">
+    <nav aria-label="Case study sections">
+      <ol>
+        <li><a href="#situation">Situation</a></li>
+        <li><a href="#problem">Problem</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#solution">Solution</a></li>
+        <li><a href="#outcome">Outcome</a></li>
+      </ol>
+    </nav>
+    <nav aria-label="Site shortcuts">
+      <ul class="chapters-site">
+        <li><a href="../work.html">Work</a></li>
+        <li><a href="../blog.html">Blog</a></li>
+        <li><a href="../connect.html">Connect</a></li>
+      </ul>
+    </nav>
+  </div>
+</div>
+
+<main id="main">
+  <!-- ========== 01 Situation ========== -->
+  <section id="situation" class="cs-section" aria-labelledby="h-situation">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">01 · Situation</p>
+        <h2 id="h-situation">QR menus arrived overnight. Accessibility never followed.</h2>
+        <p>Restaurants adopted QR menus between 2020 and 2023. To most diners they look fine. To someone with low vision, a food allergy or a cognitive difference, they are a wall of small grey text on a phone held at arm's length.</p>
+      </div>
+
+      <figure style="max-width:720px">
+        <img class="shot shot--plain" src="../images/qr-menus/qr-today.jpg" alt="A hand holding a phone showing a typical QR menu, beside a QR code and a second phone with a long, image-heavy menu in small text." width="1200" height="768" loading="lazy">
+        <figcaption>A typical QR menu today: dense, small and image-heavy.</figcaption>
+      </figure>
+
+      <div class="sub pair">
+        <figure class="quote">
+          <p class="kicker">From an interview</p>
+          <blockquote>"I handed my phone to my daughter. I felt embarrassed. It should be easier than this."</blockquote>
+          <figcaption>Robert, 74 · intercept interview</figcaption>
+        </figure>
+        <div class="hmw">
+          <p class="kicker" style="color:var(--p-ink)">The design challenge</p>
+          <p class="hmw-text">How might we redesign the QR menu so every diner, whatever their vision, age or cognitive profile, orders with full independence and without social cost?</p>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>Research design</h3>
+        <div class="glance">
+          <div class="card"><img class="method-ic" src="../images/qr-menus/method-1.jpg" alt="" width="269" height="269" loading="lazy"><h3>Intercept interviews</h3><p class="pull" style="font-size:1.6rem">n = 14</p><p class="muted">3 venues over 2 weeks. 8 to 15 minutes at the table, during post-order lulls.</p></div>
+          <div class="card"><img class="method-ic" src="../images/qr-menus/method-2.jpg" alt="" width="276" height="276" loading="lazy"><h3>Field observation</h3><p class="pull" style="font-size:1.6rem">22 orders</p><p class="muted">5 sessions. Timed first tap, font-resize behaviour and requests for help.</p></div>
+          <div class="card"><img class="method-ic" src="../images/qr-menus/method-3.jpg" alt="" width="276" height="276" loading="lazy"><h3>Competitive audit</h3><p class="pull" style="font-size:1.6rem">4 platforms</p><p class="muted">Scored against WCAG 2.2 AA and Nielsen's heuristics on iOS Safari 17 and Chrome Android 120.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 02 Problem ========== -->
+  <section id="problem" class="cs-section" aria-labelledby="h-problem">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">02 · Problem</p>
+        <h2 id="h-problem">Inaccessible QR menus are not an edge case</h2>
+        <p>Diners zoomed in public, handed phones to their children, and re-ordered the same dish for months because they knew where it sat on the screen.</p>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><p class="num">9 of 22</p><p class="lbl">observed diners used zoom or enlarged text while ordering, in front of companions</p></div>
+        <div class="stat"><p class="num">6</p><p class="lbl">diners asked a server for a paper menu or verbal help</p></div>
+        <div class="stat"><p class="num">71%</p><p class="lbl">of interviewees rarely or never found allergen information easily</p><p class="src">Interviews, n = 14</p></div>
+        <div class="stat"><p class="num">3.4×</p><p class="lbl">longer median time to order for diners who zoomed</p><p class="src">Timed, n = 9 vs n = 13</p></div>
+      </div>
+
+      <div class="sub">
+        <h3>What people said</h3>
+        <div class="quotes-slim">
+          <figure><blockquote>"I just squint and guess. I've ordered the same thing for months because I know where it is on the screen."</blockquote><figcaption>Margaret, 68 · casual dining</figcaption></figure>
+          <figure><blockquote>"I have a nut allergy. I read every description three times and I'm still not confident. I usually just ask a server anyway."</blockquote><figcaption>Priya, 31 · fast casual</figcaption></figure>
+          <figure><blockquote>"The whole thing is just a lot… Too much happening on screen. I close it and wait for someone to come over."</blockquote><figcaption>James, 26 · self-identified ADHD</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>No platform passes the baseline</h3>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">Competitive audit of four QR menu platforms against six accessibility criteria</caption>
+            <thead><tr><th scope="col">Platform</th><th scope="col">Text scaling</th><th scope="col">Screen reader</th><th scope="col">Contrast 4.5:1</th><th scope="col">Allergen tags</th><th scope="col">Preference setting</th><th scope="col">Accessible first</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="logo-cell"><img src="../images/qr-menus/logo-resy.png" alt="Resy" width="153" height="79"></span></th><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td></tr>
+              <tr><th scope="row"><span class="logo-cell"><img src="../images/qr-menus/logo-menutiger.png" alt="MenuTiger" width="229" height="79"></span></th><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym part">◐<span class="sr-only"> partial</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td></tr>
+              <tr><th scope="row"><span class="logo-cell"><img src="../images/qr-menus/logo-beaconstac.png" alt="Beaconstac" width="304" height="84"></span></th><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td></tr>
+              <tr><th scope="row"><span class="logo-cell"><img src="../images/qr-menus/logo-toast.png" alt="Toast QR" width="211" height="71"></span></th><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym part">◐<span class="sr-only"> partial</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td><td class="sym no">✗<span class="sr-only"> not supported</span></td></tr>
+              <tr><th scope="row">My design target</th><td class="sym yes">✓<span class="sr-only"> designed for</span></td><td class="sym yes">✓<span class="sr-only"> designed for</span></td><td class="sym yes">✓<span class="sr-only"> designed for</span></td><td class="sym yes">✓<span class="sr-only"> designed for</span></td><td class="sym yes">✓<span class="sr-only"> designed for</span></td><td class="sym yes">✓<span class="sr-only"> designed for</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="muted" style="margin-top:.6rem;font-size:.92rem">✓ designed to meet · ◐ partial or retrofitted · ✗ not supported. The last row is a design target, not an audit result.</p>
+      </div>
+
+      <div class="sub">
+        <h3>Five structural failures, ranked by consequence</h3>
+        <div class="sev-legend"><span class="sev sev--critical">Critical</span> blocks ordering outright <span class="sev sev--high">High</span> forces a workaround or a request for help</div>
+        <ol class="fails">
+          <li><span class="f-n" aria-hidden="true">01</span><div><div class="f-top"><h4>No in-context text size control</h4><span class="sev sev--critical">Critical</span></div><p>12 to 13px text at restaurant light levels. System zoom was the only workaround: public and slow.</p></div><span class="f-ev">Low vision · older diners</span></li>
+          <li><span class="f-n" aria-hidden="true">02</span><div><div class="f-top"><h4>Non-semantic markup</h4><span class="sev sev--critical">Critical</span></div><p>Nested divs, no headings, no alt text. For blind diners the menu was impossible to navigate.</p></div><span class="f-ev">Screen reader users</span></li>
+          <li><span class="f-n" aria-hidden="true">03</span><div><div class="f-top"><h4>Contrast below AA</h4><span class="sev sev--critical">Critical</span></div><p>Body text at 2.8 to 3.6:1. Prices, dietary marks and buttons fell furthest below 4.5:1.</p></div><span class="f-ev">Low vision</span></li>
+          <li><span class="f-n" aria-hidden="true">04</span><div><div class="f-top"><h4>Allergen information missing</h4><span class="sev sev--high">High</span></div><p>7 of 14 diners with restrictions couldn't confirm allergen status from the menu alone.</p></div><span class="f-ev">Diners with allergies</span></li>
+          <li><span class="f-n" aria-hidden="true">05</span><div><div class="f-top"><h4>No simpler view</h4><span class="sev sev--high">High</span></div><p>One image-heavy layout. Abandonment peaked among neurodivergent diners.</p></div><span class="f-ev">Neurodivergent diners</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 03 Process ========== -->
+  <section id="process" class="cs-section" aria-labelledby="h-process">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">03 · Process</p>
+        <h2 id="h-process">Principles before Figma</h2>
+        <p>I wrote six principles from the synthesis before drawing a screen. Without them, every decision becomes a preference. With them, every decision carries an obligation.</p>
+      </div>
+
+      <h3 style="margin-bottom:1.25rem">Four diners, one shared barrier</h3>
+      <div class="grid grid-4">
+        <div class="card persona"><h3>Older adult</h3><p class="who">65+ · declining near vision</p><p>Larger tap targets, readable type at arm's length, familiar patterns.</p></div>
+        <div class="card persona"><h3>Low vision</h3><p class="who">Screen reader · contrast</p><p>AA contrast, scalable text, semantic HTML, read aloud.</p></div>
+        <div class="card persona"><h3>Dyslexia</h3><p class="who">Reading · crowding</p><p>Generous line height and letter spacing, left-aligned text, clear hierarchy.</p></div>
+        <div class="card persona"><h3>Neurodivergent</h3><p class="who">ADHD · sensory</p><p>A low-stimulation mode, no autoplay, predictable patterns.</p></div>
+      </div>
+
+      <div class="sub">
+        <h3>Six principles</h3>
+        <ol class="grid grid-3" style="list-style:none">
+          <li class="card"><p class="step-badge">P-01</p><h4 style="margin-top:.5rem">Accessibility is the default</h4><p class="muted" style="margin-top:.3rem">No "normal" menu beside an "accessible" one.</p></li>
+          <li class="card"><p class="step-badge">P-02</p><h4 style="margin-top:.5rem">Preference precedes social context</h4><p class="muted" style="margin-top:.3rem">Control exists before the table watches.</p></li>
+          <li class="card"><p class="step-badge">P-03</p><h4 style="margin-top:.5rem">Progressive disclosure</h4><p class="muted" style="margin-top:.3rem">Each screen shows what the current decision needs.</p></li>
+          <li class="card"><p class="step-badge">P-04</p><h4 style="margin-top:.5rem">Safety information stays visible</h4><p class="muted" style="margin-top:.3rem">Allergen data on every item card. No tap needed.</p></li>
+          <li class="card"><p class="step-badge">P-05</p><h4 style="margin-top:.5rem">Independence, not accommodation</h4><p class="muted" style="margin-top:.3rem">Framed as personalization, not a special mode.</p></li>
+          <li class="card"><p class="step-badge">P-06</p><h4 style="margin-top:.5rem">Every fallback is dignified</h4><p class="muted" style="margin-top:.3rem">A paper menu or receipt never needs a request to a person.</p></li>
+        </ol>
+      </div>
+
+      <div class="sub choose">
+        <h3>What I rejected, and why</h3>
+        <p class="muted" style="margin-bottom:1.25rem">The principles ruled out solutions I had considered. Flip each one between the idea I rejected and the one I chose.</p>
+        <div class="grid grid-2x2">
+          <div class="card decision">
+            <p class="kicker">01 · Text size controls</p>
+            <div class="seg" data-toggle="d1" data-target="#d1" role="group" aria-label="Text size controls: rejected or chosen">
+              <button type="button" data-value="no" aria-pressed="true">Rejected</button>
+              <button type="button" data-value="yes" aria-pressed="false">Chosen</button>
+            </div>
+            <div id="d1">
+              <p data-show="d1=no"><span class="verdict">✗ Rejected</span><br>A settings icon inside the menu. The diner adjusts after the struggle, in full view.</p>
+              <p data-show="d1=yes" hidden><span class="verdict">✓ Chosen</span><br>An S, M, L selector on the landing screen. The diner chooses privately, before the menu loads.</p>
+            </div>
+          </div>
+          <div class="card decision">
+            <p class="kicker">02 · One menu or two</p>
+            <div class="seg" data-toggle="d2" data-target="#d2" role="group" aria-label="One menu or two: rejected or chosen">
+              <button type="button" data-value="no" aria-pressed="true">Rejected</button>
+              <button type="button" data-value="yes" aria-pressed="false">Chosen</button>
+            </div>
+            <div id="d2">
+              <p data-show="d2=no"><span class="verdict">✗ Rejected</span><br>Parallel Standard and Accessible layouts. The label sorts diners into in and out groups.</p>
+              <p data-show="d2=yes" hidden><span class="verdict">✓ Chosen</span><br>One design, accessible by default. Easy Read is an enhancement, not a remedy.</p>
+            </div>
+          </div>
+          <div class="card decision">
+            <p class="kicker">03 · Where dietary information lives</p>
+            <div class="seg" data-toggle="d3" data-target="#d3" role="group" aria-label="Dietary information: rejected or chosen">
+              <button type="button" data-value="no" aria-pressed="true">Rejected</button>
+              <button type="button" data-value="yes" aria-pressed="false">Chosen</button>
+            </div>
+            <div id="d3">
+              <p data-show="d3=no"><span class="verdict">✗ Rejected</span><br>Allergens in the detail view only. One tap per dish to judge safety defeats scanning.</p>
+              <p data-show="d3=yes" hidden><span class="verdict">✓ Chosen</span><br>Dietary tags on every item card in the list. No tap needed.</p>
+            </div>
+          </div>
+          <div class="card decision">
+            <p class="kicker">04 · The paper menu fallback</p>
+            <div class="seg" data-toggle="d4" data-target="#d4" role="group" aria-label="Paper menu fallback: rejected or chosen">
+              <button type="button" data-value="no" aria-pressed="true">Rejected</button>
+              <button type="button" data-value="yes" aria-pressed="false">Chosen</button>
+            </div>
+            <div id="d4">
+              <p data-show="d4=no"><span class="verdict">✗ Rejected</span><br>Relying on a verbal request to the server. A public admission of struggle.</p>
+              <p data-show="d4=yes" hidden><span class="verdict">✓ Chosen</span><br>Discreet "Print Menu" and "Request Printed Receipt" links. Self-service and quiet.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 04 Solution ========== -->
+  <section id="solution" class="cs-section" aria-labelledby="h-solution">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">04 · Solution</p>
+        <h2 id="h-solution">Set preferences before the menu loads</h2>
+        <p>Try it. These are the controls on the landing screen. The menu responds the way the prototype does. Sample dishes only.</p>
+      </div>
+
+      <div class="grid grid-2" style="align-items:start">
+        <div class="card stack">
+          <p class="kicker">Landing screen</p>
+          <div class="menu-demo" style="max-width:none">
+            <div class="controls">
+              <div class="row"><span id="qs-l">Text size</span>
+                <div class="seg" data-toggle="qrsize" data-target="#menu-demo" role="group" aria-labelledby="qs-l">
+                  <button type="button" data-value="s" aria-pressed="false">S</button>
+                  <button type="button" data-value="m" aria-pressed="true">M</button>
+                  <button type="button" data-value="l" aria-pressed="false">L</button>
+                </div>
+              </div>
+              <div class="row"><span id="qa-l">Read aloud</span>
+                <div class="seg" data-toggle="qraloud" data-target="#menu-demo" role="group" aria-labelledby="qa-l">
+                  <button type="button" data-value="off" aria-pressed="true">Off</button>
+                  <button type="button" data-value="on" aria-pressed="false">On</button>
+                </div>
+              </div>
+              <div class="row"><span id="qm-l">View</span>
+                <div class="seg" data-toggle="qrmode" data-target="#menu-demo" role="group" aria-labelledby="qm-l">
+                  <button type="button" data-value="std" aria-pressed="true">Standard</button>
+                  <button type="button" data-value="easy" aria-pressed="false">Easy Read</button>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="muted">When Read Aloud is on, a "reading mode active" badge stays visible while browsing, so low-vision diners always know support is on. Easy Read drops photos and opens up the spacing.</p>
+        </div>
+
+        <div id="menu-demo" class="menu-demo" data-qrsize="m" data-qraloud="off" data-qrmode="std">
+          <div class="menu-phone" aria-label="Sample menu preview" role="region">
+            <span class="aloud-badge"><span aria-hidden="true">🔊</span> Reading mode active</span>
+            <div class="menu-item">
+              <span class="pic" aria-hidden="true"></span>
+              <div>
+                <h4>Garden lentil soup</h4>
+                <p class="desc">Red lentils, cumin, lemon.</p>
+                <p class="price">$7</p>
+                <ul class="tags"><li class="tag">Vegan</li><li class="tag">Gluten-free</li></ul>
+                <span class="add" aria-hidden="true">Add to order</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <span class="pic" aria-hidden="true"></span>
+              <div>
+                <h4>Grilled chicken bowl</h4>
+                <p class="desc">Rice, greens, tahini dressing.</p>
+                <p class="price">$14</p>
+                <ul class="tags"><li class="tag">Contains sesame</li><li class="tag">Dairy-free</li></ul>
+                <span class="add" aria-hidden="true">Add to order</span>
+              </div>
+            </div>
+            <div class="menu-item">
+              <span class="pic" aria-hidden="true"></span>
+              <div>
+                <h4>Walnut brownie</h4>
+                <p class="desc">Dark chocolate, toasted walnuts.</p>
+                <p class="price">$6</p>
+                <ul class="tags"><li class="tag">Contains tree nuts</li><li class="tag">Contains egg</li><li class="tag">Contains dairy</li></ul>
+                <span class="add" aria-hidden="true">Add to order</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>Three flows, one system</h3>
+        <div class="stepper" data-tabs>
+          <div role="tablist" aria-label="Prototype flows">
+            <button role="tab" id="t-f1" aria-controls="p-f1" aria-selected="true"><span class="step-n">1</span> Preference</button>
+            <button role="tab" id="t-f2" aria-controls="p-f2" aria-selected="false"><span class="step-n">2</span> Browsing</button>
+            <button role="tab" id="t-f3" aria-controls="p-f3" aria-selected="false"><span class="step-n">3</span> Checkout</button>
+          </div>
+          <div role="tabpanel" id="p-f1" aria-labelledby="t-f1" tabindex="0">
+            <div class="text-then-media">
+              <div class="stack"><p>A landing screen invites diners to set text size and Read Aloud privately. A WCAG 2.2 AA badge signals support up front, before a problem appears.</p><p class="muted">The most load-bearing decision in the design.</p></div>
+              <div class="phones">
+                <figure><img class="shot--plain" src="../images/qr-menus/pref-default.png" alt="Accessible Menu landing screen: Choose your preferred viewing settings, text size S, M or L with M selected, a Read Aloud switch turned off, and a Start Menu button." width="560" height="924" loading="lazy"><figcaption>Default settings</figcaption></figure>
+                <figure><img class="shot--plain" src="../images/qr-menus/pref-large.png" alt="The same landing screen with Large text and Read Aloud turned on, showing a Reading mode active badge." width="560" height="899" loading="lazy"><figcaption>Large text, Read Aloud on</figcaption></figure>
+              </div>
+            </div>
+          </div>
+          <div role="tabpanel" id="p-f2" aria-labelledby="t-f2" tabindex="0" hidden>
+            <div class="text-then-media">
+              <div class="stack"><p>Dietary tags sit on every card. The order is fixed: name, description, price, tags, button. Every tap target clears 44pt.</p><p>Easy Read drops the photos and opens up the spacing, for diners who find a busy screen overwhelming.</p></div>
+              <div class="phones">
+                <figure><img class="shot--plain" src="../images/qr-menus/browse.png" alt="Appetizers list: each dish shows name, description, price, dietary tags such as Vegan, Crunchy and Nut-Free, and a View Details button." width="560" height="1270" loading="lazy"><figcaption>Browsing, standard</figcaption></figure>
+                <figure><img class="shot--plain" src="../images/qr-menus/easy-read.png" alt="Easy Read view: text-only cards with name, price, dietary tags and a View Details button, with generous spacing and no photos." width="560" height="1090" loading="lazy"><figcaption>Easy Read</figcaption></figure>
+                <figure><img class="shot--plain" src="../images/qr-menus/item.png" alt="Spring Rolls detail page: dietary information tags, a description, an Add to Order button, a note saying staff are happy to help with questions, and Easy Read and Print Menu buttons." width="560" height="794" loading="lazy"><figcaption>Dish detail</figcaption></figure>
+              </div>
+            </div>
+          </div>
+          <div role="tabpanel" id="p-f3" aria-labelledby="t-f3" tabindex="0" hidden>
+            <div class="text-then-media">
+              <div class="stack"><p>Order review shows every item with quantity controls and a live total. Subtotal, tax and total are visible before Place Order.</p><p>"Request Printed Receipt" sits below the button as a quiet link. It is not labelled as an accessibility feature. It is there for anyone.</p></div>
+              <div class="phones">
+                <figure><img class="shot--plain" src="../images/qr-menus/checkout-2.png" alt="Your Order screen with two dishes and quantity controls, a subtotal, tax and total, Add More Items and Place Order buttons, and a Request Printed Receipt link." width="560" height="1037" loading="lazy"><figcaption>Order review</figcaption></figure>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sub">
+        <h3>Every feature traces to a signal</h3>
+        <ul class="trace">
+          <li><p>Small text drove public zoom mid-meal</p><span class="arrow" aria-hidden="true">→</span><p><strong>S, M, L selector on the landing screen</strong></p></li>
+          <li><p>Non-semantic markup blocked screen readers</p><span class="arrow" aria-hidden="true">→</span><p><strong>Semantic HTML, ARIA roles, headings, alt text, read aloud</strong></p></li>
+          <li><p>Grey text at 2.8 to 3.6:1 contrast</p><span class="arrow" aria-hidden="true">→</span><p><strong>All text at 4.5:1 or more. Buttons and prices above 7:1</strong></p></li>
+          <li><p>Allergen data missing or behind a tap</p><span class="arrow" aria-hidden="true">→</span><p><strong>Dietary tags on every card</strong></p></li>
+          <li><p>One image-heavy layout</p><span class="arrow" aria-hidden="true">→</span><p><strong>Easy Read: text cards, no photos, generous spacing</strong></p></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== 05 Outcome ========== -->
+  <section id="outcome" class="cs-section" aria-labelledby="h-outcome">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="num">05 · Outcome</p>
+        <h2 id="h-outcome">How I'll know it works</h2>
+        <p>Accessible design without measurement is a hypothesis. I set the success targets before the prototype was done. These are targets, not results yet.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="sr-only">Success metrics and targets</caption>
+          <thead><tr><th scope="col">Goal</th><th scope="col">Metric</th><th scope="col">Method</th><th scope="col">Target</th></tr></thead>
+          <tbody>
+            <tr><td>Independent ordering</td><td>Orders finished without staff help</td><td>Moderated testing, all 4 groups</td><td><strong>≥ 85%</strong></td></tr>
+            <tr><td>Adoption</td><td>Sessions using the preference screen</td><td>Product analytics</td><td><strong>&gt; 40%</strong></td></tr>
+            <tr><td>Speed parity</td><td>Time to first order vs current menu</td><td>Comparative testing</td><td><strong>No slower</strong></td></tr>
+            <tr><td>Allergen confidence</td><td>Allergy questions to staff</td><td>Operator survey, before and after</td><td><strong>≥ 30% fewer</strong></td></tr>
+            <tr><td>Cognitive load</td><td>Pauses over 3 seconds</td><td>Session recordings</td><td><strong>&lt; 2 per session</strong></td></tr>
+            <tr><td>Self-service fallback</td><td>Paper menu requests made in the app</td><td>Observation and analytics</td><td><strong>&gt; 60%</strong></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="sub">
+        <p class="pull">Accessibility is not a feature. <em>It is a trust signal.</em> A menu designed for the median diner tells every other diner where they rank.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="wrap next-cs">
+  <a href="maker-works.html"><span aria-hidden="true">←</span> Previous: Maker Works</a>
+  <a href="cockpit.html">Next: GM Hummer EV <span aria-hidden="true">→</span></a>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p class="signoff">Brought to you with curiosity and care <span class="sig">Srivardini Reddy</span></p>
+    <p class="muted a11y-hint">Change text size, contrast, spacing and motion from the round accessibility button, bottom right.</p>
+  </div>
+</footer>
+</body>
+</html>
